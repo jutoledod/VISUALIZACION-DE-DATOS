@@ -1,0 +1,1451 @@
+﻿oferta_id,contenido_id,territorio_CONTRATO_SIM,plazo_meses_SIM,exclusividad_SIM,costo_licencia_total_SIM_usd,reproducciones_proyectadas_SIM,ingreso_atribuido_proyectado_SIM_usd,riesgo_renovacion_SIM,tipo_dato
+OFER_00001,MOV_174733,Chile,36,0,137950,10827,23141,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00002,SER_209634,Cono Sur,12,0,60552,20644,34136,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00003,SER_86936,Latinoamérica,36,0,422715,40735,37407,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00004,SER_83755,Latinoamérica,24,1,222766,168288,224265,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00005,MOV_436398,Global selectivo,24,0,17692,25391,11720,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00006,SER_209505,Global selectivo,18,0,372804,39301,87321,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00007,SER_79808,Global selectivo,18,0,60945,28356,15643,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00008,SER_34481,Global selectivo,24,0,99425,14460,5889,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00009,MOV_58232,Cono Sur,24,0,22079,66863,105465,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00010,MOV_508935,Chile,36,1,567514,15062,9078,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00011,MOV_123235,Iberoamérica,36,0,1390232,67179,44517,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00012,SER_95193,Iberoamérica,24,0,37449,66621,109136,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00013,SER_240746,Global selectivo,24,0,23979,32426,17877,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00014,SER_249534,Cono Sur,24,0,97858,54563,109784,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00015,SER_125030,Iberoamérica,18,0,220389,36469,80228,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00016,MOV_1029827,Chile,18,1,183348,67948,71520,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00017,SER_62119,Iberoamérica,24,1,169179,36886,59764,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00018,SER_84896,Global selectivo,18,0,71022,89071,61595,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00019,SER_44396,Global selectivo,24,1,100279,20722,28798,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00020,MOV_114286,Global selectivo,12,0,78714,21485,25974,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00021,SER_136283,Cono Sur,24,0,90543,68951,97319,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00022,MOV_935906,Latinoamérica,18,1,128941,19334,33274,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00023,MOV_1086260,Iberoamérica,24,0,57506,7322,7153,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00024,MOV_89888,Cono Sur,24,1,292267,247801,418610,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00025,MOV_82639,Cono Sur,24,0,33575,20574,26622,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00026,MOV_758891,Latinoamérica,36,0,93363,52801,24090,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00027,MOV_955531,Latinoamérica,24,1,171533,20399,45157,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00028,MOV_940241,Chile,24,0,1439395,71514,80206,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00029,MOV_1058638,Global selectivo,24,0,75994,23072,8233,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00030,MOV_41382,Iberoamérica,36,0,48620,27208,16867,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00031,MOV_372758,Cono Sur,12,0,25364,58527,46971,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00032,SER_65693,Cono Sur,36,1,78429,102045,102438,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00033,SER_83095,Latinoamérica,18,1,150605,103794,151796,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00034,MOV_114285,Chile,36,0,45951,87693,182895,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00035,SER_84076,Cono Sur,36,1,146691,30137,60980,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00036,MOV_483983,Latinoamérica,24,0,133529,15045,24327,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00037,MOV_1016283,Cono Sur,24,0,107154,53023,47740,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00038,SER_85927,Latinoamérica,12,0,33360,19204,35334,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00039,SER_61739,Iberoamérica,24,0,300383,23949,47103,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00040,MOV_1032666,Latinoamérica,12,0,197732,44693,23607,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00041,MOV_268531,Iberoamérica,12,0,235166,18337,10010,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00042,MOV_252171,Latinoamérica,24,0,92619,46951,33447,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00043,SER_137840,Latinoamérica,12,0,67465,29583,51666,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00044,SER_158036,Global selectivo,24,0,36766,23316,22010,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00045,MOV_166076,Global selectivo,24,0,99174,37777,32103,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00046,MOV_118051,Iberoamérica,18,0,241109,6815,12055,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00047,MOV_223706,Global selectivo,24,0,423506,57722,27062,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00048,MOV_475149,Latinoamérica,24,0,149322,40623,56724,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00049,MOV_1122504,Chile,24,0,64854,91452,94703,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00050,MOV_1147400,Chile,24,1,152746,41693,31731,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00051,SER_34408,Global selectivo,24,0,49910,46567,84317,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00052,MOV_1284157,Cono Sur,36,0,89016,70487,93534,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00053,MOV_333658,Latinoamérica,24,1,24549,38439,15773,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00054,SER_73036,Cono Sur,24,0,95734,9921,3978,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00055,SER_69274,Global selectivo,24,0,60608,46214,53262,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00056,MOV_432976,Latinoamérica,24,1,126550,56675,75777,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00057,MOV_469916,Global selectivo,36,0,407763,16756,30288,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00058,MOV_659370,Chile,24,0,183536,75577,43520,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00059,SER_120089,Iberoamérica,12,0,99866,84067,121280,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00060,MOV_78047,Chile,24,1,84007,57485,65049,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00061,MOV_216541,Cono Sur,12,1,159199,50426,72539,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00062,SER_98780,Iberoamérica,18,0,312332,14932,27555,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00063,SER_128726,Global selectivo,24,0,65755,28418,25638,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00064,SER_80763,Iberoamérica,18,0,126021,59925,74364,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00065,MOV_610201,Global selectivo,36,0,116311,7092,11586,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00066,MOV_381341,Iberoamérica,12,0,204525,40765,30953,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00067,MOV_204968,Iberoamérica,18,0,79396,12795,8805,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00068,MOV_795514,Global selectivo,12,0,124047,10126,16490,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00069,MOV_1438288,Chile,24,0,144521,29011,51257,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00070,MOV_1027982,Global selectivo,36,1,35200,10947,7897,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00071,SER_239615,Iberoamérica,24,1,29847,36277,17671,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00072,SER_127529,Cono Sur,18,0,39385,27722,45262,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00073,MOV_241927,Global selectivo,24,0,40150,44898,44228,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00074,MOV_257932,Global selectivo,24,0,527439,106384,146279,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00075,MOV_874299,Iberoamérica,24,0,347121,27766,45269,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00076,MOV_49505,Latinoamérica,12,0,13000,319519,537055,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00077,MOV_608195,Iberoamérica,24,0,85766,103320,186805,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00078,SER_89726,Chile,24,0,31858,41037,27815,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00079,MOV_512196,Global selectivo,18,0,320050,105989,204379,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00080,MOV_650783,Chile,24,0,349003,110115,48226,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00081,MOV_333112,Global selectivo,24,0,56639,31117,66795,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00082,SER_88369,Iberoamérica,24,0,411630,34110,20757,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00083,MOV_487680,Global selectivo,12,0,579478,56553,20658,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00084,SER_228784,Cono Sur,24,0,122982,171093,296398,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00085,SER_85113,Cono Sur,24,0,236596,3407,5087,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00086,SER_61422,Cono Sur,12,0,48770,12611,13254,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00087,SER_155256,Chile,24,0,177585,147483,271059,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00088,MOV_554279,Chile,36,0,237907,70734,142842,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00089,MOV_66125,Chile,24,0,86035,48493,77906,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00090,SER_213744,Global selectivo,24,1,59587,26379,18709,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00091,MOV_654739,Chile,24,0,385674,14659,29082,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00092,MOV_635887,Latinoamérica,12,0,178987,24580,11589,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00093,SER_75269,Global selectivo,18,1,79518,34458,23940,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00094,MOV_914203,Global selectivo,24,0,342996,27480,44950,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00095,SER_57481,Global selectivo,18,0,239535,55591,34736,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00096,MOV_97051,Latinoamérica,24,0,101256,56846,97700,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00097,MOV_529207,Latinoamérica,18,0,150193,27888,61003,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00098,MOV_1407011,Global selectivo,24,0,497560,14931,21985,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00099,MOV_1015606,Latinoamérica,24,0,173770,74695,29543,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00100,MOV_1078023,Chile,24,0,253380,50152,25396,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00101,MOV_426563,Iberoamérica,24,0,284359,357164,593261,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00102,SER_221433,Global selectivo,24,1,57907,19776,39250,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00103,MOV_116835,Iberoamérica,18,1,196353,73116,47641,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00104,SER_95839,Global selectivo,18,0,54924,46779,60950,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00105,SER_67676,Latinoamérica,36,0,116260,96575,80889,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00106,SER_243832,Latinoamérica,36,0,198701,83886,74502,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00107,SER_136638,Chile,24,0,198719,94450,134761,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00108,SER_98003,Global selectivo,18,0,230828,16872,35683,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00109,SER_96945,Cono Sur,12,1,119499,28436,61063,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00110,MOV_164558,Latinoamérica,24,0,495535,62539,45227,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00111,SER_40841,Chile,12,0,28571,31431,40594,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00112,SER_122468,Cono Sur,24,0,378894,34123,44643,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00113,MOV_203101,Cono Sur,36,0,59860,167181,176104,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00114,SER_73920,Iberoamérica,24,1,19859,18922,20023,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00115,SER_213169,Latinoamérica,18,1,29838,33242,49256,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00116,MOV_1205025,Chile,12,0,43429,21008,9010,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00117,MOV_44718,Chile,18,0,246990,43687,38493,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00118,SER_86558,Cono Sur,24,0,44418,56561,88249,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00119,MOV_363343,Chile,18,0,31019,65883,38727,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00120,MOV_356149,Global selectivo,18,0,269610,22794,19622,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00121,MOV_727121,Iberoamérica,24,0,150501,39870,60026,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00122,MOV_475094,Latinoamérica,36,0,25463,193649,399814,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00123,SER_91814,Cono Sur,18,0,72989,44240,55500,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00124,SER_83941,Global selectivo,24,0,104827,58777,24073,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00125,MOV_279096,Latinoamérica,24,1,234791,56658,50362,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00126,MOV_366901,Chile,18,0,450670,36721,65543,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00127,SER_67230,Latinoamérica,18,0,27542,123451,71021,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00128,SER_153985,Latinoamérica,24,0,33825,18025,11085,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00129,MOV_429189,Cono Sur,18,0,208051,130901,205141,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00130,MOV_1135229,Iberoamérica,12,0,48296,131086,205834,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00131,MOV_248212,Chile,36,0,28374,137964,164622,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00132,MOV_1000081,Cono Sur,18,0,328799,9336,13675,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00133,MOV_677179,Global selectivo,12,0,101858,210019,145487,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00134,SER_70777,Chile,24,0,79068,33351,24942,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00135,MOV_700391,Chile,24,0,95693,40022,43395,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00136,MOV_653851,Iberoamérica,24,0,294762,33984,29329,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00137,SER_281982,Chile,24,0,67460,19277,8016,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00138,MOV_517814,Latinoamérica,36,0,123927,135295,86927,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00139,MOV_87101,Iberoamérica,18,1,323819,96179,120270,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00140,MOV_756999,Cono Sur,24,0,78204,124554,261712,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00141,SER_82747,Chile,24,0,244287,102824,143099,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00142,SER_66788,Iberoamérica,18,0,172466,49331,30418,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00143,SER_77284,Cono Sur,24,0,114194,57795,115493,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00144,SER_44671,Iberoamérica,24,0,53917,26315,20752,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00145,SER_100444,Latinoamérica,24,0,183564,10923,12405,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00146,MOV_81188,Cono Sur,36,1,116610,49166,17298,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00147,SER_44549,Cono Sur,12,0,162484,82817,88710,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00148,MOV_1109237,Global selectivo,24,0,182911,9868,19235,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00149,MOV_1053600,Latinoamérica,12,0,143392,18019,25953,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00150,MOV_298582,Iberoamérica,24,0,152664,105245,177213,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00151,SER_37101,Cono Sur,24,0,43450,14403,30107,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00152,MOV_191562,Global selectivo,18,0,35803,81821,112754,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00153,SER_112951,Cono Sur,12,0,58899,29801,42637,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00154,SER_127000,Iberoamérica,24,0,161610,64055,81761,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00155,MOV_329805,Global selectivo,18,1,66487,112219,166731,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00156,SER_34277,Chile,24,0,295522,17987,17040,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00157,SER_66122,Global selectivo,36,0,22011,15415,23919,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00158,SER_93471,Iberoamérica,24,0,41035,35757,70321,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00159,MOV_64720,Chile,24,0,217950,244936,295797,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00160,MOV_37757,Chile,36,1,811382,26371,23472,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00161,SER_39259,Chile,36,0,188759,17671,6717,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00162,SER_218784,Global selectivo,18,0,40781,17537,31982,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00163,MOV_478508,Cono Sur,12,0,89767,70217,152169,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00164,SER_110283,Latinoamérica,18,0,74989,29098,53611,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00165,MOV_83564,Latinoamérica,24,0,175830,29218,12855,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00166,SER_129236,Global selectivo,18,0,162765,8637,8414,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00167,MOV_718930,Global selectivo,12,1,509026,146274,133461,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00168,SER_241127,Chile,18,1,79092,154913,242184,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00169,SER_281561,Cono Sur,18,0,263298,12209,10162,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00170,MOV_1024535,Latinoamérica,18,1,112301,46424,73475,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00171,SER_93509,Chile,36,0,107653,32962,57550,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00172,MOV_674865,Global selectivo,36,1,229894,12907,20302,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00173,MOV_1017163,Global selectivo,36,0,47361,51564,109740,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00174,MOV_56906,Chile,24,0,189070,145983,227211,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00175,MOV_42966,Global selectivo,24,1,109435,59576,123112,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00176,MOV_114887,Latinoamérica,24,0,121126,26635,24373,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00177,SER_38527,Cono Sur,12,1,194638,63596,66649,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00178,SER_155789,Chile,36,0,46294,10915,18636,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00179,SER_39191,Global selectivo,24,0,257087,48433,75569,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00180,MOV_929170,Iberoamérica,24,0,30634,38920,56807,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00181,MOV_446131,Cono Sur,18,0,120400,28670,43155,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00182,SER_44037,Cono Sur,18,0,129396,25742,33708,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00183,MOV_785976,Cono Sur,24,0,108201,166125,190934,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00184,MOV_558095,Latinoamérica,18,1,400278,27139,34446,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00185,MOV_420821,Global selectivo,18,1,89235,43719,44274,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00186,MOV_583083,Iberoamérica,18,0,197012,123115,140162,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00187,MOV_1382406,Global selectivo,24,0,168830,22511,45786,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00188,SER_83439,Global selectivo,12,0,297499,26907,26979,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00189,SER_205072,Global selectivo,18,0,99234,21322,45239,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00190,SER_89614,Iberoamérica,24,0,205764,61517,121555,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00191,SER_106251,Latinoamérica,12,1,157825,38344,39662,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00192,SER_82856,Global selectivo,36,0,22329,13258,14547,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00193,MOV_1010818,Latinoamérica,24,0,141714,40303,73137,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00194,MOV_44129,Chile,24,0,107075,20626,10300,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00195,SER_230059,Global selectivo,24,1,38939,23837,32310,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00196,SER_280889,Iberoamérica,18,0,44732,8965,13963,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00197,MOV_361297,Chile,24,0,937326,10788,6667,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00198,SER_220507,Iberoamérica,24,1,152604,22285,44602,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00199,SER_284899,Global selectivo,12,0,20488,30389,22528,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00200,SER_251319,Iberoamérica,18,1,86643,40026,31858,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00201,MOV_79433,Chile,36,1,108427,52476,82304,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00202,MOV_553882,Global selectivo,18,0,71209,84035,151090,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00203,SER_225467,Global selectivo,12,0,92273,82674,185862,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00204,SER_119267,Global selectivo,24,0,94454,137537,211785,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00205,SER_56432,Global selectivo,12,0,26687,24057,30566,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00206,MOV_82657,Chile,24,0,12008,48660,44319,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00207,SER_153719,Global selectivo,24,1,95481,15546,11518,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00208,SER_196098,Cono Sur,24,0,194175,19422,32333,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00209,SER_231072,Chile,18,1,35293,29339,14516,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00210,SER_154400,Chile,24,0,155617,139969,212785,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00211,MOV_36699,Cono Sur,24,1,290537,66630,59411,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00212,MOV_166452,Cono Sur,36,0,145995,86876,77005,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00213,SER_225268,Iberoamérica,12,1,202248,13877,24723,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00214,MOV_86868,Iberoamérica,36,0,143493,6632,10809,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00215,SER_210916,Latinoamérica,12,1,99830,33606,26288,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00216,SER_113378,Latinoamérica,24,0,189555,65293,47791,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00217,SER_210611,Latinoamérica,24,0,59351,10146,11213,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00218,SER_82067,Global selectivo,24,0,354325,21819,48612,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00219,SER_58935,Chile,24,0,84125,132394,188829,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00220,SER_203299,Cono Sur,18,1,103969,147936,304117,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00221,SER_31862,Latinoamérica,12,0,77306,22980,29810,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00222,MOV_79553,Cono Sur,12,1,129584,81668,108316,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00223,SER_218263,Chile,24,1,97975,139739,110161,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00224,MOV_861035,Global selectivo,24,0,80932,50258,70081,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00225,SER_123591,Chile,12,1,519398,17491,34295,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00226,SER_203810,Latinoamérica,12,0,114005,49668,90026,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00227,MOV_412862,Global selectivo,24,1,398298,31176,12441,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00228,SER_236572,Iberoamérica,12,1,83298,18750,41875,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00229,MOV_795109,Global selectivo,24,0,95269,55176,62565,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00230,SER_235389,Chile,18,0,32606,22544,32896,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00231,MOV_124093,Latinoamérica,36,0,53873,115687,122408,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00232,SER_243667,Global selectivo,12,0,60336,56485,54644,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00233,SER_69217,Cono Sur,18,0,285694,21872,46951,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00234,SER_92788,Global selectivo,24,0,40199,41366,92578,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00235,SER_60781,Latinoamérica,24,0,197300,56161,101201,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00236,MOV_31007,Global selectivo,12,0,28365,32381,15394,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00237,SER_101972,Chile,36,0,269398,18923,30311,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00238,SER_88501,Latinoamérica,24,1,47941,38949,69582,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00239,MOV_926670,Latinoamérica,12,0,359403,53182,20901,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00240,SER_66330,Global selectivo,12,0,41467,30710,60830,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00241,MOV_46953,Latinoamérica,36,0,188918,67570,30893,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00242,SER_68952,Chile,36,1,62636,38808,54590,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00243,SER_121066,Iberoamérica,18,0,31730,50114,23897,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00244,MOV_388333,Chile,24,0,72211,52584,67718,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00245,MOV_42291,Latinoamérica,24,0,92953,35791,12560,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00246,SER_25891,Latinoamérica,12,1,29124,160539,345067,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00247,MOV_423949,Iberoamérica,24,0,296001,63217,38774,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00248,SER_154301,Iberoamérica,18,0,84864,15611,28277,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00249,MOV_682377,Cono Sur,12,1,77920,5501,7152,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00250,SER_41507,Iberoamérica,18,0,64533,5250,10373,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00251,MOV_401104,Chile,24,0,182073,88882,135783,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00252,SER_59634,Cono Sur,12,1,273908,64567,119493,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00253,MOV_82675,Cono Sur,24,0,147064,18151,39734,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00254,SER_32515,Chile,24,0,40571,156963,109450,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00255,SER_64500,Latinoamérica,12,0,474191,47910,49351,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00256,SER_34924,Iberoamérica,24,0,98616,7392,15172,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00257,MOV_554311,Chile,24,0,18738,47509,45203,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00258,SER_216487,Iberoamérica,18,0,101912,66093,35586,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00259,SER_113419,Chile,36,0,96107,9195,17904,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00260,SER_210704,Iberoamérica,24,0,31437,229672,119293,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00261,SER_83314,Global selectivo,24,0,46815,148815,299574,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00262,MOV_192145,Global selectivo,12,0,594666,10919,13398,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00263,MOV_62977,Iberoamérica,24,1,124543,22100,13499,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00264,SER_83595,Latinoamérica,18,0,43264,26279,35281,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00265,SER_98637,Global selectivo,18,0,78175,59148,126666,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00266,MOV_890980,Latinoamérica,18,0,97409,81241,65259,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00267,SER_121591,Cono Sur,36,0,45649,75363,166052,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00268,SER_215593,Latinoamérica,18,0,46257,29214,48908,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00269,MOV_468219,Global selectivo,18,0,64273,48460,98112,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00270,SER_282786,Iberoamérica,24,0,103720,9199,15535,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00271,MOV_82695,Global selectivo,24,0,246611,70096,148201,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00272,SER_90382,Latinoamérica,18,0,142130,2520,2109,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00273,SER_132124,Latinoamérica,24,0,142213,41893,65662,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00274,MOV_228177,Iberoamérica,24,0,76032,30264,57621,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00275,SER_241100,Global selectivo,36,1,30034,48570,24489,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00276,SER_89148,Iberoamérica,24,0,140805,12162,23574,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00277,SER_231454,Latinoamérica,24,0,29718,6515,14274,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00278,SER_249110,Latinoamérica,36,1,12704,3484,4570,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00279,MOV_826953,Cono Sur,12,1,343544,41826,77628,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00280,MOV_522016,Global selectivo,24,0,82484,52029,112267,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00281,SER_126787,Chile,18,0,53651,24927,42260,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00282,MOV_574758,Latinoamérica,24,0,54931,17794,7454,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00283,MOV_284288,Iberoamérica,12,1,41557,85175,81524,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00284,MOV_408626,Chile,24,0,167181,36227,79966,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00285,SER_72927,Iberoamérica,24,0,251583,122017,95015,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00286,MOV_84226,Cono Sur,36,0,228809,18502,38401,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00287,MOV_598413,Iberoamérica,36,0,148301,35085,42686,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00288,SER_205024,Cono Sur,24,0,129431,21646,8862,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00289,SER_67054,Latinoamérica,12,1,66180,110586,74256,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00290,MOV_1122618,Latinoamérica,12,0,70697,22519,42536,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00291,MOV_618352,Global selectivo,18,0,119030,125236,196923,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00292,MOV_1205679,Chile,24,0,53437,48324,72105,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00293,SER_132750,Iberoamérica,24,0,61007,94698,146077,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00294,SER_67177,Global selectivo,12,0,300436,11951,24068,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00295,MOV_395991,Iberoamérica,24,0,242872,80719,130354,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00296,SER_74187,Chile,24,0,88957,40330,86243,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00297,MOV_1211999,Chile,12,1,42662,16391,21826,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00298,MOV_892222,Chile,36,0,478028,40178,47900,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00299,SER_51473,Chile,24,0,55358,23672,40617,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00300,MOV_64004,Latinoamérica,12,0,81930,79468,97722,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00301,MOV_166822,Cono Sur,36,0,31793,46775,41721,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00302,MOV_700869,Iberoamérica,36,0,86082,18312,11233,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00303,MOV_347847,Iberoamérica,24,0,64977,63192,23234,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00304,MOV_1013228,Global selectivo,24,0,45265,17558,39260,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00305,SER_48139,Global selectivo,24,0,523596,64530,51013,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00306,MOV_1180199,Iberoamérica,24,1,95956,26872,43694,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00307,SER_64432,Chile,18,1,41632,123574,133684,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00308,SER_76977,Chile,24,1,20434,58903,117869,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00309,SER_132902,Cono Sur,12,1,55389,10092,19241,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00310,SER_120648,Iberoamérica,24,0,75187,34497,64187,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00311,SER_282474,Iberoamérica,24,0,28856,37701,54692,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00312,MOV_434358,Global selectivo,24,0,309499,58742,89144,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00313,MOV_57019,Cono Sur,24,0,90112,48646,108870,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00314,SER_281665,Cono Sur,36,1,159275,45118,81834,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00315,MOV_1280468,Latinoamérica,12,0,75483,51713,47152,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00316,MOV_464111,Global selectivo,12,0,755155,9102,16609,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00317,SER_68248,Chile,36,0,33200,26495,12562,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00318,MOV_568091,Latinoamérica,24,0,12805,76685,30940,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00319,MOV_348674,Cono Sur,36,0,151428,18927,26236,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00320,MOV_804862,Cono Sur,24,0,38262,32034,46530,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00321,SER_216931,Latinoamérica,12,1,66346,12190,10422,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00322,SER_82028,Global selectivo,24,0,47434,63046,54908,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00323,MOV_613377,Cono Sur,18,0,316019,62675,139429,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00324,SER_220286,Cono Sur,36,1,64341,11698,12239,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00325,MOV_208512,Latinoamérica,36,0,113462,15371,26625,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00326,MOV_1361292,Global selectivo,36,0,65534,40667,25156,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00327,MOV_450806,Chile,24,0,126739,135153,300717,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00328,MOV_410366,Chile,24,0,138583,138879,247526,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00329,MOV_768503,Cono Sur,24,0,90533,82445,59064,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00330,MOV_265019,Latinoamérica,18,0,75473,115818,184928,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00331,MOV_85533,Global selectivo,18,0,165598,37963,53985,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00332,MOV_457840,Global selectivo,24,0,61711,59888,46696,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00333,MOV_1353002,Iberoamérica,36,0,67814,33450,51960,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00334,SER_210181,Cono Sur,24,0,55580,19497,42956,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00335,SER_61463,Iberoamérica,24,0,314021,114073,221455,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00336,SER_34359,Cono Sur,24,0,170540,34179,32172,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00337,MOV_974576,Chile,24,1,236863,20797,28486,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00338,SER_220593,Cono Sur,36,0,89563,91722,95031,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00339,SER_116328,Iberoamérica,18,0,30490,62586,28060,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00340,MOV_1232449,Chile,24,0,52004,17936,8159,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00341,SER_204716,Chile,24,0,24256,59055,54355,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00342,MOV_1088563,Latinoamérica,24,0,126184,18638,40206,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00343,SER_208251,Chile,12,0,134823,53916,54382,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00344,MOV_367326,Iberoamérica,24,0,91521,13933,16611,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00345,SER_73704,Latinoamérica,24,0,367361,51157,61062,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00346,SER_249670,Global selectivo,18,0,28360,31297,69774,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00347,MOV_83660,Cono Sur,18,0,311410,13977,5674,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00348,MOV_184345,Chile,24,0,111818,26968,47757,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00349,SER_78646,Iberoamérica,36,0,52832,12032,13238,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00350,SER_214582,Cono Sur,36,0,71500,35650,77189,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00351,MOV_765869,Cono Sur,24,0,234962,51014,65788,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00352,MOV_41513,Chile,24,0,89158,51248,23442,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00353,SER_51564,Cono Sur,18,1,114554,11515,8868,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00354,MOV_410126,Latinoamérica,24,0,356453,66216,27363,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00355,SER_66515,Latinoamérica,36,0,47018,12728,28435,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00356,MOV_308639,Iberoamérica,24,0,94166,44747,50919,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00357,MOV_608813,Cono Sur,36,0,46902,52095,35142,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00358,MOV_59238,Latinoamérica,36,0,56248,56228,47540,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00359,MOV_332179,Global selectivo,36,0,81787,130344,56846,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00360,SER_93051,Latinoamérica,24,1,51114,18454,16711,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00361,MOV_1192209,Latinoamérica,24,0,18780,4608,3598,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00362,MOV_205601,Latinoamérica,24,0,200051,122975,88461,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00363,MOV_139329,Cono Sur,24,0,130051,70424,113523,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00364,SER_198240,Latinoamérica,18,0,75764,21596,35555,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00365,SER_118809,Global selectivo,24,1,155289,10426,19477,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00366,SER_85233,Latinoamérica,24,0,41433,66472,133742,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00367,SER_38948,Latinoamérica,24,0,9940,89270,133074,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00368,SER_64503,Iberoamérica,24,0,171000,42754,15428,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00369,MOV_965731,Cono Sur,24,1,13440,97668,146346,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00370,SER_93855,Global selectivo,36,0,132312,11561,9910,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00371,MOV_389015,Global selectivo,24,0,28958,204727,176177,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00372,MOV_938086,Cono Sur,24,0,64641,18606,8112,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00373,SER_61339,Iberoamérica,18,0,206861,17487,13838,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00374,MOV_1022690,Cono Sur,12,0,436726,28402,18318,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00375,MOV_1076032,Latinoamérica,24,0,45866,108115,236037,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00376,MOV_426808,Cono Sur,18,0,2539251,19986,34034,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00377,MOV_40690,Cono Sur,12,0,204250,26296,50660,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00378,MOV_94204,Iberoamérica,24,0,80128,22459,8020,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00379,SER_111354,Chile,12,0,31564,26623,51089,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00380,SER_136630,Cono Sur,24,1,73859,91971,131537,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00381,SER_252830,Chile,12,0,16148,45103,71042,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00382,SER_225005,Latinoamérica,24,0,126815,66534,77074,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00383,SER_229213,Global selectivo,18,0,290783,74855,65951,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00384,SER_81924,Cono Sur,12,0,71394,32137,22189,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00385,SER_220105,Cono Sur,18,1,28075,13108,7671,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00386,SER_112953,Global selectivo,18,0,30349,23621,53015,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00387,SER_47034,Cono Sur,18,0,63237,29019,47452,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00388,SER_201478,Iberoamérica,36,1,111449,21611,22666,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00389,MOV_538335,Iberoamérica,36,0,50976,16090,29669,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00390,SER_33405,Global selectivo,18,0,82519,115255,203428,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00391,MOV_262649,Cono Sur,18,0,95255,17500,7278,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00392,SER_283306,Iberoamérica,12,1,327038,9342,8690,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00393,SER_220118,Latinoamérica,24,0,49681,11489,11790,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00394,SER_63998,Iberoamérica,18,0,70679,94047,33657,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00395,MOV_1418522,Global selectivo,24,0,141738,32799,11878,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00396,SER_205655,Latinoamérica,12,0,84211,6555,11620,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00397,SER_49767,Global selectivo,12,0,99390,21606,32228,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00398,SER_197373,Chile,18,1,83741,60076,73728,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00399,SER_78482,Cono Sur,18,0,39518,95512,65752,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00400,SER_235577,Global selectivo,18,1,60496,37519,65812,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00401,MOV_423611,Cono Sur,12,0,34900,51351,20377,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00402,SER_45305,Cono Sur,24,0,131867,21891,34729,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00403,MOV_500919,Chile,12,0,50501,94594,159048,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00404,SER_46881,Chile,18,0,24164,10862,19366,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00405,SER_80018,Chile,12,0,98256,16858,15505,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00406,SER_259188,Iberoamérica,24,0,57806,48475,55352,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00407,MOV_330947,Cono Sur,24,0,531081,66536,120487,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00408,MOV_589612,Cono Sur,24,0,79887,33773,20991,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00409,SER_58981,Latinoamérica,24,0,286380,68849,75945,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00410,SER_154647,Latinoamérica,12,0,160062,17735,35505,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00411,MOV_310127,Iberoamérica,18,0,214747,147441,233948,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00412,MOV_1061117,Global selectivo,18,0,60948,68650,83706,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00413,SER_48977,Chile,24,0,28547,20239,19435,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00414,MOV_417415,Chile,18,0,92475,109294,124718,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00415,SER_31941,Global selectivo,24,1,21828,52902,39991,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00416,MOV_272878,Latinoamérica,24,0,115598,64990,143071,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00417,MOV_38579,Chile,18,0,53007,22100,15962,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00418,SER_84028,Latinoamérica,18,0,40082,20802,8405,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00419,MOV_183026,Iberoamérica,12,0,96061,28967,62058,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00420,SER_59708,Latinoamérica,36,0,105217,18423,40999,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00421,MOV_1396888,Cono Sur,24,1,100742,95465,83219,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00422,SER_66806,Cono Sur,12,0,585127,19099,35498,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00423,SER_67242,Chile,12,0,80507,20320,25559,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00424,SER_60910,Iberoamérica,24,0,211273,62033,40690,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00425,SER_116768,Iberoamérica,24,0,32632,33929,61661,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00426,SER_62112,Cono Sur,18,0,114165,9550,11761,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00427,SER_281420,Chile,18,0,27266,108929,233884,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00428,SER_88798,Cono Sur,36,0,61648,50380,98396,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00429,MOV_501902,Iberoamérica,12,0,93176,33744,44698,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00430,SER_244984,Chile,12,0,41102,13044,8739,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00431,SER_70634,Iberoamérica,24,0,79550,14163,9795,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00432,MOV_81460,Latinoamérica,24,0,78173,113523,236107,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00433,MOV_329556,Chile,36,0,202213,40126,85973,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00434,MOV_396289,Iberoamérica,24,0,55051,39548,22910,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00435,SER_263311,Latinoamérica,12,1,98875,13383,24967,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00436,MOV_724717,Global selectivo,18,0,96702,74626,72546,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00437,MOV_391629,Global selectivo,24,0,127202,100767,78141,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00438,MOV_1057577,Iberoamérica,18,0,512439,94811,75233,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00439,MOV_284689,Global selectivo,18,0,249185,27708,15310,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00440,SER_61441,Cono Sur,18,0,25519,9828,21112,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00441,MOV_574284,Latinoamérica,18,1,28267,42853,73816,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00442,MOV_198287,Iberoamérica,18,0,93589,195434,270256,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00443,SER_80504,Latinoamérica,24,1,54425,15088,33106,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00444,MOV_362739,Cono Sur,12,0,556442,27013,23035,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00445,SER_83393,Latinoamérica,18,1,95669,12287,15722,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00446,SER_212075,Cono Sur,12,1,149319,101573,172572,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00447,MOV_542178,Chile,36,1,343237,151378,325905,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00448,SER_72487,Cono Sur,12,0,89003,17857,38414,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00449,SER_76811,Cono Sur,24,0,71832,154800,330367,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00450,SER_235867,Latinoamérica,36,1,378675,126609,166896,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00451,MOV_1150394,Global selectivo,18,0,31165,226523,184357,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00452,SER_99674,Latinoamérica,24,0,223954,20758,41702,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00453,SER_69441,Iberoamérica,18,0,174011,12486,25400,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00454,MOV_62156,Chile,18,0,42616,102251,220683,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00455,SER_253736,Latinoamérica,24,0,88195,18154,32708,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00456,MOV_123587,Latinoamérica,24,0,171573,17106,23756,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00457,SER_30800,Iberoamérica,12,0,162856,43203,80589,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00458,SER_197892,Latinoamérica,18,0,16062,50256,22885,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00459,SER_126164,Global selectivo,24,0,91697,33178,74045,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00460,SER_79421,Latinoamérica,24,1,146019,25111,50034,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00461,MOV_368031,Cono Sur,18,1,43586,25306,35307,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00462,MOV_74536,Global selectivo,24,1,53227,14687,25968,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00463,SER_45571,Chile,12,0,177778,125775,261927,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00464,SER_61322,Chile,24,0,17408,50638,19994,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00465,SER_46575,Chile,24,0,75726,79549,113560,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00466,SER_116609,Latinoamérica,24,0,83313,14720,5570,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00467,SER_126687,Chile,24,0,262574,19683,41962,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00468,MOV_346401,Iberoamérica,18,0,686713,33583,23962,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00469,MOV_324562,Cono Sur,24,0,122275,46946,75293,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00470,SER_42419,Global selectivo,24,0,89491,71904,34344,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00471,MOV_1335881,Iberoamérica,24,0,58271,38151,40670,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00472,MOV_207932,Latinoamérica,24,0,349205,251920,404705,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00473,SER_34319,Chile,12,0,112853,31303,46630,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00474,SER_205960,Cono Sur,36,0,145115,30723,33275,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00475,SER_101171,Latinoamérica,24,0,15869,21688,42252,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00476,MOV_42307,Global selectivo,18,0,54730,111275,60040,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00477,SER_72055,Iberoamérica,18,1,24277,52570,55806,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00478,SER_89754,Global selectivo,36,1,123193,34301,39827,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00479,MOV_1144932,Chile,18,0,348482,60553,109188,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00480,MOV_425274,Iberoamérica,36,1,58294,30698,64175,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00481,SER_216074,Cono Sur,36,0,65432,107900,121276,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00482,SER_75254,Global selectivo,18,0,331237,79678,79330,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00483,MOV_653598,Cono Sur,24,0,102441,84804,81170,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00484,MOV_155776,Chile,24,1,82477,21521,28368,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00485,SER_62688,Cono Sur,36,0,1897594,79720,154132,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00486,MOV_242262,Latinoamérica,12,0,144549,31882,66046,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00487,MOV_329020,Iberoamérica,12,0,65654,118400,113504,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00488,SER_68083,Cono Sur,12,0,13103,115628,98712,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00489,MOV_472516,Latinoamérica,36,0,68013,25404,43680,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00490,MOV_1119106,Iberoamérica,24,0,33913,35939,42192,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00491,MOV_133521,Latinoamérica,24,0,79987,186444,408727,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00492,SER_62863,Global selectivo,36,0,103934,5589,2173,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00493,MOV_352161,Latinoamérica,24,0,18552,211730,131878,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00494,MOV_80276,Cono Sur,12,0,80357,38196,77473,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00495,SER_89765,Global selectivo,24,0,50318,42614,56507,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00496,SER_77512,Cono Sur,24,0,148940,10427,14925,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00497,SER_194677,Latinoamérica,24,0,120742,72076,156196,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00498,MOV_430172,Global selectivo,18,0,84154,28234,17980,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00499,SER_31803,Global selectivo,12,0,442260,34416,57795,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00500,MOV_329996,Iberoamérica,12,1,120746,21729,21933,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00501,SER_88040,Iberoamérica,18,1,1924197,54874,94281,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00502,SER_95941,Iberoamérica,36,0,108806,44527,89132,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00503,MOV_81179,Global selectivo,24,0,115587,31972,60377,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00504,MOV_420279,Cono Sur,24,1,33234,13516,21467,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00505,SER_51503,Latinoamérica,24,1,28312,11351,15731,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00506,MOV_133701,Chile,24,0,48623,7697,11400,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00507,SER_243086,Iberoamérica,24,0,183113,123152,60900,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00508,MOV_52208,Global selectivo,36,0,784398,51491,55951,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00509,MOV_894686,Iberoamérica,24,1,67752,42411,61664,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00510,MOV_159014,Global selectivo,18,0,77759,61122,104564,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00511,SER_276292,Global selectivo,36,0,176215,21285,42575,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00512,SER_93983,Latinoamérica,24,0,305061,18666,13720,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00513,SER_66647,Iberoamérica,24,0,91326,76882,134825,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00514,SER_18848,Cono Sur,24,1,115136,112767,67516,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00515,SER_260606,Cono Sur,18,0,78147,41192,48203,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00516,MOV_109520,Iberoamérica,18,0,97728,103897,116782,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00517,MOV_117534,Cono Sur,24,0,177563,48465,88696,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00518,MOV_256057,Chile,18,0,250990,70545,43875,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00519,SER_154624,Latinoamérica,18,1,35914,40072,82453,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00520,MOV_121210,Latinoamérica,36,0,86936,21503,9088,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00521,SER_54310,Global selectivo,18,0,157190,23050,34995,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00522,SER_112884,Latinoamérica,24,0,78449,6848,3257,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00523,SER_98811,Iberoamérica,24,0,46494,26337,14328,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00524,MOV_69735,Cono Sur,36,0,424663,310052,374069,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00525,SER_70650,Chile,36,0,39753,41778,44303,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00526,SER_220377,Cono Sur,18,0,16932,34642,32028,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00527,MOV_217708,Latinoamérica,12,0,47233,65865,111384,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00528,MOV_615115,Global selectivo,18,1,40035,65613,58010,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00529,SER_45871,Chile,18,1,56317,63024,48414,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00530,MOV_1416904,Cono Sur,18,0,217996,8139,6352,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00531,MOV_128206,Iberoamérica,18,1,94472,29145,58881,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00532,MOV_682708,Chile,24,0,116487,44752,89611,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00533,SER_237233,Cono Sur,24,0,35272,14278,15486,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00534,SER_61828,Chile,12,1,90656,49417,102884,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00535,SER_93216,Chile,12,1,192503,30414,49985,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00536,SER_201836,Iberoamérica,24,0,87845,25771,54299,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00537,SER_80510,Chile,24,0,66057,67858,119552,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00538,SER_135750,Cono Sur,18,0,94863,23119,21478,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00539,SER_95396,Global selectivo,24,1,91364,87373,185900,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00540,MOV_514710,Cono Sur,18,0,132553,122933,252965,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00541,MOV_642538,Global selectivo,18,0,164958,31806,67409,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00542,MOV_849369,Latinoamérica,36,1,138790,81909,123984,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00543,SER_65176,Latinoamérica,12,1,199645,77719,29596,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00544,SER_92394,Cono Sur,18,0,59948,13462,26003,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00545,MOV_615165,Cono Sur,18,0,34988,8735,8454,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00546,MOV_299824,Iberoamérica,24,0,62536,15611,33063,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00547,MOV_92472,Latinoamérica,36,0,118985,49054,72604,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00548,MOV_91333,Cono Sur,24,1,48362,102291,184693,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00549,MOV_575299,Global selectivo,36,0,101117,63645,65156,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00550,MOV_565426,Iberoamérica,24,0,85367,6374,6631,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00551,MOV_508018,Chile,24,0,198843,127059,122996,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00552,MOV_420648,Iberoamérica,24,1,264148,26138,57774,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00553,MOV_43942,Global selectivo,36,0,128914,69912,124832,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00554,SER_45835,Iberoamérica,24,0,11435,18954,40243,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00555,MOV_331781,Chile,24,0,127698,155764,83869,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00556,SER_37616,Latinoamérica,24,0,40395,34719,22837,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00557,SER_119243,Chile,18,0,97854,31832,18878,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00558,SER_107001,Chile,24,1,28886,22729,26680,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00559,MOV_580626,Latinoamérica,18,0,66821,17723,21435,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00560,MOV_445710,Chile,12,0,17118,109199,42588,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00561,MOV_27584,Cono Sur,24,0,175437,52011,113751,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00562,SER_44072,Cono Sur,24,0,53609,23922,21512,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00563,MOV_363486,Iberoamérica,24,1,26377,7943,11413,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00564,SER_78154,Chile,24,0,318362,27373,57536,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00565,MOV_83389,Iberoamérica,24,0,44052,36441,43218,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00566,SER_124641,Chile,36,0,49094,4976,4326,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00567,SER_209168,Iberoamérica,24,1,198564,41694,66699,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00568,MOV_823464,Chile,12,0,460753,44091,83145,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00569,SER_99180,Iberoamérica,24,0,86358,46363,31104,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00570,MOV_977223,Cono Sur,36,1,33828,120089,189702,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00571,MOV_505513,Global selectivo,18,0,77168,117471,185222,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00572,SER_230685,Iberoamérica,24,0,107505,28641,43496,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00573,SER_31251,Chile,18,0,205406,63569,99068,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00574,MOV_294741,Iberoamérica,12,0,153303,13631,19726,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00575,SER_91871,Iberoamérica,36,1,117537,16539,17931,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00576,MOV_84404,Iberoamérica,36,0,200068,26077,25848,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00577,SER_112738,Cono Sur,18,0,60892,28105,29516,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00578,MOV_489245,Cono Sur,18,0,234704,194786,396479,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00579,MOV_524738,Chile,24,0,224873,18223,15529,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00580,MOV_613486,Latinoamérica,12,0,147383,61308,104920,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00581,MOV_581387,Cono Sur,36,0,427858,197002,345240,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00582,SER_121083,Chile,18,0,108182,44211,85424,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00583,MOV_54700,Chile,24,0,63474,130306,198345,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00584,SER_104206,Latinoamérica,12,0,322311,129024,95016,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00585,MOV_274820,Cono Sur,18,1,151807,104950,119326,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00586,MOV_629542,Global selectivo,24,1,333669,69972,134590,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00587,MOV_400928,Latinoamérica,24,1,19837,275277,114374,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00588,SER_215597,Latinoamérica,24,0,34950,9636,12906,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00589,SER_124727,Latinoamérica,36,0,39743,31934,56566,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00590,MOV_719128,Cono Sur,36,0,28757,26368,50488,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00591,SER_61678,Cono Sur,36,0,29941,12323,22192,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00592,SER_232636,Latinoamérica,18,0,132055,61026,126351,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00593,SER_132924,Iberoamérica,12,0,294677,28424,23467,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00594,SER_231156,Chile,24,0,53106,47483,43328,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00595,MOV_324542,Global selectivo,24,0,93094,38447,25230,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00596,SER_81119,Cono Sur,18,0,56544,48961,44176,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00597,MOV_681349,Global selectivo,24,0,159162,9704,18168,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00598,MOV_1094274,Iberoamérica,36,0,160955,302321,599993,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00599,SER_284019,Chile,12,0,116993,20683,36832,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00600,MOV_149509,Cono Sur,18,0,59755,54592,89740,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00601,SER_282582,Iberoamérica,24,0,201350,34385,46216,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00602,SER_72952,Global selectivo,24,0,296031,18096,10897,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00603,SER_72311,Iberoamérica,36,0,310297,77414,87137,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00604,MOV_375572,Latinoamérica,24,1,85107,53428,94854,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00605,MOV_41210,Chile,24,0,28622,104269,94991,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00606,MOV_878183,Cono Sur,24,0,525391,41794,32576,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00607,MOV_664236,Cono Sur,12,1,142432,28824,34778,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00608,MOV_340601,Global selectivo,18,0,58821,62134,126572,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00609,SER_99810,Cono Sur,36,1,90796,23176,18282,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00610,MOV_608085,Latinoamérica,24,0,100235,75527,97387,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00611,MOV_58718,Chile,12,0,33982,91747,175055,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00612,MOV_294308,Chile,12,0,46621,82775,48358,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00613,MOV_535292,Global selectivo,24,0,120122,142945,95917,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00614,MOV_78214,Global selectivo,24,0,50181,94431,109171,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00615,MOV_1304594,Iberoamérica,18,0,203664,74217,149977,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00616,SER_241257,Latinoamérica,18,1,124162,85907,112797,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00617,SER_38233,Cono Sur,36,0,86615,10569,9541,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00618,SER_120355,Latinoamérica,12,0,77589,44138,61039,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00619,SER_136733,Latinoamérica,24,0,121700,15703,6627,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00620,MOV_42507,Cono Sur,12,0,175547,153492,191320,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00621,SER_125510,Cono Sur,36,0,15933,13828,17241,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00622,SER_233064,Chile,24,0,49697,38768,48285,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00623,MOV_367147,Cono Sur,24,1,115223,267474,248331,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00624,MOV_1127175,Cono Sur,24,0,173336,62282,77873,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00625,SER_85512,Latinoamérica,12,1,129312,66527,112742,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00626,SER_47442,Iberoamérica,24,0,115462,46081,82037,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00627,MOV_379170,Cono Sur,36,0,152279,32612,63255,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00628,SER_154861,Chile,18,1,340134,132414,236937,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00629,SER_217048,Iberoamérica,24,1,331918,9224,8162,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00630,MOV_49013,Cono Sur,12,1,120264,54089,93837,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00631,SER_96478,Chile,24,1,169727,44942,56214,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00632,MOV_449498,Latinoamérica,18,0,52407,59554,71378,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00633,MOV_364051,Chile,24,1,180635,35499,35168,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00634,SER_157411,Iberoamérica,24,0,106542,42579,64617,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00635,MOV_209032,Global selectivo,24,0,400760,115799,219405,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00636,SER_93741,Latinoamérica,24,0,53670,109402,73642,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00637,SER_284811,Iberoamérica,24,0,99438,13381,12915,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00638,MOV_1026227,Global selectivo,18,0,58111,41921,26413,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00639,SER_32017,Latinoamérica,12,0,180173,85974,157590,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00640,SER_235199,Cono Sur,24,0,183483,38672,67778,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00641,MOV_43090,Chile,36,0,29573,43475,18407,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00642,SER_138357,Iberoamérica,12,0,99823,203513,371644,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00643,SER_241555,Chile,36,0,4223,34247,47620,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00644,MOV_952062,Chile,18,0,218234,24978,53930,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00645,MOV_615457,Latinoamérica,18,0,209648,176750,341256,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00646,MOV_138376,Chile,24,0,92913,82938,173450,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00647,SER_35346,Chile,18,1,33336,30642,35528,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00648,MOV_1424678,Chile,24,0,116304,33480,22131,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00649,SER_128094,Iberoamérica,24,0,389350,22620,45630,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00650,SER_126538,Latinoamérica,24,0,147267,15943,30651,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00651,MOV_1058647,Latinoamérica,24,1,193098,228541,240855,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00652,SER_67051,Latinoamérica,18,0,40290,45956,52825,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00653,MOV_765897,Cono Sur,18,0,49009,11417,23778,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00654,MOV_114587,Chile,36,0,36138,17360,9997,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00655,MOV_1356890,Global selectivo,36,0,96856,91519,83320,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00656,MOV_631346,Chile,18,0,85044,9637,4972,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00657,MOV_79548,Cono Sur,36,0,528459,58832,99874,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00658,MOV_34335,Iberoamérica,24,0,113707,25264,21577,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00659,SER_154241,Iberoamérica,18,0,26855,14942,26166,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00660,MOV_69270,Cono Sur,12,0,194917,37573,65725,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00661,SER_34371,Iberoamérica,24,0,64318,7984,12642,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00662,SER_139535,Global selectivo,24,1,60936,24195,45908,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00663,MOV_52321,Iberoamérica,12,0,300581,8889,7740,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00664,MOV_911926,Latinoamérica,12,0,101350,7055,7092,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00665,MOV_416234,Global selectivo,24,1,261059,24357,15799,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00666,MOV_467952,Iberoamérica,18,0,221686,116448,87781,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00667,SER_158360,Global selectivo,24,0,13263,29818,39172,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00668,MOV_258230,Iberoamérica,36,0,152149,52043,95782,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00669,SER_238488,Iberoamérica,24,0,22239,105817,134232,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00670,MOV_181647,Cono Sur,18,1,52412,125945,137491,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00671,MOV_171179,Cono Sur,12,0,731142,87019,36525,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00672,SER_271646,Chile,24,0,131935,23186,36477,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00673,MOV_380622,Chile,12,0,119876,20885,39149,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00674,SER_77649,Global selectivo,36,0,160345,17110,8750,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00675,SER_38199,Chile,12,0,115546,29415,12565,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00676,SER_87526,Iberoamérica,12,0,99366,22993,13626,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00677,MOV_865559,Chile,24,0,31661,40489,78168,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00678,MOV_529485,Cono Sur,12,0,169156,22483,38480,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00679,MOV_1438991,Cono Sur,12,0,6728,275097,189761,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00680,MOV_672035,Latinoamérica,24,0,113325,17740,12027,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00681,MOV_84250,Iberoamérica,24,0,277374,62484,113472,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00682,MOV_278924,Cono Sur,36,0,49625,21562,28607,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00683,SER_45472,Iberoamérica,12,0,218806,48431,41627,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00684,MOV_485415,Cono Sur,24,1,128767,15724,29057,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00685,MOV_662638,Chile,24,0,141033,41219,37583,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00686,SER_225887,Iberoamérica,18,0,73678,17905,22261,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00687,SER_114971,Latinoamérica,24,1,86553,24970,22539,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00688,MOV_403308,Global selectivo,18,0,37793,14870,9718,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00689,MOV_182972,Iberoamérica,18,0,238852,134244,211900,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00690,MOV_117691,Chile,18,0,116360,35731,42045,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00691,SER_46707,Chile,24,1,17781,29730,26400,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00692,SER_114472,Cono Sur,36,0,269587,64686,51628,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00693,SER_88959,Iberoamérica,24,0,37597,33273,26762,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00694,MOV_412190,Iberoamérica,36,0,107822,128528,276854,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00695,SER_84646,Global selectivo,12,0,97193,5751,3022,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00696,MOV_434552,Global selectivo,24,0,216972,39515,69710,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00697,SER_33828,Cono Sur,24,0,39287,42269,42622,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00698,MOV_608649,Chile,36,0,82605,24783,22188,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00699,MOV_717694,Iberoamérica,24,1,200670,52661,82175,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00700,SER_63006,Global selectivo,12,0,320088,20097,38339,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00701,SER_98290,Latinoamérica,12,0,357830,32083,48769,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00702,SER_86833,Cono Sur,18,0,17410,132472,192724,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00703,SER_91552,Latinoamérica,12,1,386403,27083,23986,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00704,SER_79514,Global selectivo,24,0,116597,78139,91276,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00705,MOV_180863,Iberoamérica,18,1,14097,25335,54263,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00706,SER_102712,Cono Sur,24,1,209234,47391,51390,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00707,MOV_285783,Global selectivo,12,0,80702,36094,39523,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00708,MOV_351460,Iberoamérica,24,1,59891,88964,34411,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00709,MOV_1142913,Global selectivo,36,0,255490,104354,85487,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00710,MOV_399121,Chile,24,0,229156,11072,5505,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00711,SER_69974,Global selectivo,12,1,182567,35360,34861,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00712,SER_273701,Latinoamérica,24,0,87859,469621,177970,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00713,SER_201967,Iberoamérica,24,0,177897,30595,59636,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00714,SER_228115,Chile,24,1,56547,30741,14399,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00715,SER_98161,Chile,36,0,57845,280522,534447,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00716,SER_64410,Latinoamérica,36,0,149855,10020,8735,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00717,SER_236674,Global selectivo,12,0,80388,8245,5096,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00718,MOV_688335,Latinoamérica,12,0,161894,25118,21617,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00719,MOV_41156,Iberoamérica,24,0,80230,317074,436084,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00720,MOV_362105,Chile,18,0,242256,25398,41814,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00721,SER_98149,Cono Sur,12,0,27202,6925,13307,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00722,MOV_418879,Cono Sur,12,0,980887,35443,71874,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00723,MOV_68737,Cono Sur,24,0,246781,22828,49735,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00724,MOV_211067,Chile,24,0,109051,75756,78108,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00725,MOV_277546,Global selectivo,24,0,289407,14903,9350,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00726,SER_91520,Cono Sur,24,0,29451,26579,48952,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00727,MOV_150213,Iberoamérica,12,1,58851,94258,135013,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00728,MOV_296137,Chile,24,1,252249,93939,208698,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00729,MOV_483898,Cono Sur,12,0,31358,29738,42956,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00730,SER_230003,Global selectivo,36,0,184853,31022,35493,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00731,SER_31549,Iberoamérica,36,0,68266,9489,13275,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00732,SER_59720,Chile,24,0,226466,34476,73364,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00733,MOV_609242,Chile,24,0,113687,82956,63476,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00734,MOV_411840,Latinoamérica,24,0,187713,65314,80132,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00735,SER_99353,Latinoamérica,24,0,113505,12813,24020,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00736,SER_254072,Global selectivo,18,0,158401,28072,14955,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00737,MOV_302150,Latinoamérica,24,1,213562,269078,502475,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00738,SER_62610,Global selectivo,24,0,266122,13559,11171,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00739,MOV_331962,Cono Sur,24,0,439504,95948,132854,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00740,MOV_1011477,Latinoamérica,24,1,43939,2798,1942,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00741,MOV_391975,Latinoamérica,12,0,51224,65156,71636,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00742,MOV_284305,Global selectivo,12,0,154900,58756,26547,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00743,SER_104431,Latinoamérica,12,0,85069,32013,19408,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00744,SER_210956,Iberoamérica,24,1,81734,15914,25958,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00745,SER_76768,Cono Sur,24,0,71458,36009,33478,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00746,MOV_49017,Cono Sur,24,0,124049,46362,23473,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00747,SER_230691,Iberoamérica,36,0,20566,145906,150318,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00748,MOV_397520,Cono Sur,24,0,121261,40667,43978,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00749,SER_64375,Iberoamérica,18,0,37951,95429,164901,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00750,SER_197150,Global selectivo,36,0,49240,90659,127759,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00751,MOV_1413163,Cono Sur,24,1,24947,15415,22646,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00752,SER_62196,Cono Sur,18,0,819557,56552,53679,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00753,MOV_274626,Chile,24,0,35224,254133,154356,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00754,SER_72610,Cono Sur,12,0,173618,16485,8303,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00755,MOV_531326,Iberoamérica,24,0,214285,149571,137151,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00756,SER_87498,Latinoamérica,36,1,11563,9080,4511,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00757,SER_33970,Latinoamérica,18,1,32048,15240,26338,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00758,MOV_647063,Chile,36,0,447061,53417,43067,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00759,MOV_256311,Latinoamérica,24,0,158055,23085,36090,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00760,MOV_148265,Latinoamérica,36,0,203096,65853,145948,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00761,SER_262902,Cono Sur,36,0,104031,135367,258563,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00762,MOV_330457,Global selectivo,18,1,82952,94382,157791,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00763,MOV_73579,Cono Sur,24,0,437111,74852,52137,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00764,SER_241609,Cono Sur,18,0,31143,31828,43263,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00765,MOV_110677,Cono Sur,24,0,75361,23097,49438,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00766,SER_69153,Chile,24,1,58972,16792,8112,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00767,MOV_974262,Global selectivo,12,0,168169,39925,37797,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00768,MOV_258456,Global selectivo,18,1,25185,77751,174520,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00769,SER_21936,Global selectivo,36,0,52174,12365,27051,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00770,SER_205636,Latinoamérica,12,0,79330,13403,8740,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00771,MOV_635918,Global selectivo,12,1,82271,19609,22417,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00772,SER_62046,Global selectivo,36,1,55188,52495,75627,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00773,MOV_58428,Chile,24,0,367672,18500,22810,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00774,MOV_70981,Global selectivo,24,1,40997,75825,95968,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00775,MOV_157834,Iberoamérica,12,1,41373,13271,21383,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00776,SER_80930,Iberoamérica,36,1,89455,30615,21462,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00777,SER_33824,Chile,12,0,169721,39489,76596,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00778,MOV_944401,Iberoamérica,24,1,23972,36373,20878,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00779,MOV_1121575,Cono Sur,12,1,56076,22891,33606,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00780,SER_80377,Global selectivo,12,0,95651,7955,14537,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00781,SER_278922,Latinoamérica,24,0,93553,59981,31476,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00782,MOV_1172648,Iberoamérica,18,0,526070,146040,184177,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00783,SER_100350,Global selectivo,12,0,136330,114497,170382,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00784,MOV_457041,Cono Sur,24,0,10442,35676,31516,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00785,MOV_105885,Chile,24,1,46269,119244,166744,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00786,SER_88815,Chile,12,1,66278,190588,106698,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00787,MOV_1015595,Iberoamérica,12,0,258002,69252,124261,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00788,SER_34307,Cono Sur,36,1,123015,37776,68738,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00789,SER_118958,Latinoamérica,18,1,68658,59347,61803,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00790,SER_229036,Chile,24,0,124391,120496,132316,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00791,SER_78209,Iberoamérica,18,1,141946,27394,58467,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00792,SER_156608,Iberoamérica,36,0,25784,46988,74421,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00793,SER_215454,Latinoamérica,24,0,513251,31123,21849,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00794,MOV_242033,Global selectivo,12,0,53066,20005,40105,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00795,MOV_796849,Iberoamérica,24,0,81696,62209,125639,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00796,SER_234910,Global selectivo,24,0,79395,18296,19780,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00797,SER_41727,Global selectivo,12,1,122745,188366,209221,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00798,SER_254477,Chile,12,0,175480,74361,90658,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00799,SER_85702,Latinoamérica,36,0,95179,33303,52474,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00800,SER_157282,Cono Sur,36,1,37677,51442,83103,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00801,MOV_125509,Chile,12,0,600596,86948,170845,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00802,SER_90844,Global selectivo,24,0,34461,63129,133311,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00803,SER_79238,Global selectivo,24,1,88514,20980,45193,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00804,MOV_1133602,Chile,12,0,20921,17523,29206,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00805,SER_245143,Latinoamérica,18,0,307615,77585,171435,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00806,SER_66872,Latinoamérica,12,0,32177,33554,68416,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00807,SER_44550,Chile,36,1,118520,174150,159857,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00808,SER_204276,Cono Sur,24,0,102368,61762,53741,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00809,SER_201819,Cono Sur,24,1,16182,88334,97236,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00810,MOV_175774,Cono Sur,12,0,113842,117102,44037,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00811,SER_65160,Latinoamérica,24,0,65673,13800,25334,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00812,SER_129195,Chile,12,0,90552,8432,16143,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00813,MOV_407448,Cono Sur,12,0,44475,136874,165013,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00814,MOV_201132,Cono Sur,18,0,120948,40919,44248,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00815,SER_88516,Latinoamérica,36,0,37318,18345,25377,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00816,SER_53606,Global selectivo,24,0,134136,11987,7687,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00817,MOV_297608,Cono Sur,18,0,617687,118798,176693,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00818,SER_229135,Latinoamérica,12,0,12497,8800,16505,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00819,SER_244474,Global selectivo,12,0,87494,20080,16778,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00820,SER_71694,Cono Sur,12,1,114413,25906,19963,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00821,SER_87544,Cono Sur,24,1,380530,37744,41486,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00822,MOV_533991,Chile,18,1,172023,42035,34580,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00823,MOV_1114738,Latinoamérica,18,0,400506,51375,53242,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00824,SER_77652,Cono Sur,18,0,306891,33330,72812,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00825,SER_221688,Latinoamérica,24,1,111959,32086,19143,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00826,MOV_483877,Chile,12,0,23447,86150,96782,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00827,MOV_400610,Latinoamérica,24,0,34022,283043,128561,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00828,MOV_1220646,Cono Sur,24,0,79532,61886,138886,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00829,MOV_137217,Cono Sur,12,1,63811,47321,37565,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00830,SER_98830,Iberoamérica,18,0,61392,201890,202804,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00831,MOV_652722,Latinoamérica,18,1,38916,17129,6395,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00832,MOV_670429,Global selectivo,36,1,210207,167202,236778,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00833,SER_68604,Iberoamérica,24,0,79826,119330,166865,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00834,SER_224412,Latinoamérica,36,1,61715,36804,66304,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00835,SER_40127,Cono Sur,18,0,184481,129611,290921,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00836,MOV_376565,Cono Sur,24,0,145466,38451,59342,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00837,SER_42589,Iberoamérica,36,0,177881,28347,25955,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00838,MOV_350845,Iberoamérica,12,0,24459,28946,34026,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00839,MOV_41110,Cono Sur,24,0,118650,38180,78620,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00840,MOV_46562,Iberoamérica,36,1,85278,133842,97100,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00841,SER_114118,Iberoamérica,24,0,63295,11889,16228,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00842,MOV_565743,Latinoamérica,36,1,207589,145612,101887,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00843,SER_212350,Global selectivo,24,0,136301,54117,108612,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00844,SER_283645,Latinoamérica,12,0,66401,36714,65977,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00845,SER_1402,Cono Sur,24,0,998341,14203,23944,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00846,SER_89600,Global selectivo,12,0,66893,26508,55394,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00847,SER_261834,Iberoamérica,36,0,72902,33739,42141,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00848,SER_157205,Cono Sur,36,0,92855,26756,26598,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00849,MOV_296159,Global selectivo,24,1,96987,49368,61496,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00850,MOV_399056,Latinoamérica,36,0,114865,20077,41128,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00851,MOV_337404,Global selectivo,24,0,266985,85359,103210,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00852,SER_32868,Global selectivo,24,0,525769,119411,139958,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00853,MOV_365222,Iberoamérica,36,0,98190,50924,39614,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00854,MOV_215180,Global selectivo,18,1,337157,28218,30841,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00855,SER_62277,Iberoamérica,12,0,45950,38559,44120,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00856,SER_98410,Cono Sur,12,0,136732,78492,119020,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00857,SER_61123,Cono Sur,24,1,162352,33448,47987,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00858,MOV_383121,Chile,18,1,28160,39314,35966,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00859,SER_112836,Cono Sur,18,0,58144,82445,142896,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00860,SER_136828,Cono Sur,24,0,42103,8692,17439,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00861,MOV_644124,Global selectivo,12,0,205699,228827,153370,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00862,MOV_1023922,Iberoamérica,12,1,19500,65111,125143,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00863,MOV_800669,Global selectivo,18,0,152038,84497,101101,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00864,SER_113358,Global selectivo,36,1,24447,61471,66632,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00865,SER_71834,Cono Sur,18,0,92173,52380,75881,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00866,MOV_48946,Iberoamérica,12,0,46625,293039,602417,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00867,MOV_344041,Cono Sur,24,1,298764,30186,42010,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00868,MOV_59436,Global selectivo,12,0,995055,49686,79386,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00869,MOV_228161,Cono Sur,24,0,134940,65939,44052,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00870,MOV_801335,Latinoamérica,36,0,792903,153618,73635,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00871,MOV_36950,Latinoamérica,18,0,46734,62019,35892,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00872,SER_80585,Latinoamérica,12,0,157475,26555,20152,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00873,MOV_482373,Global selectivo,18,0,109105,58561,123393,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00874,SER_128991,Global selectivo,24,0,402502,33260,14618,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00875,MOV_513691,Latinoamérica,24,0,84739,99875,92572,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00876,MOV_548754,Latinoamérica,12,0,97101,123484,119992,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00877,MOV_172391,Iberoamérica,12,0,352834,163299,266241,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00878,SER_50865,Latinoamérica,24,1,79499,23687,23864,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00879,SER_65493,Chile,24,0,66628,44184,70788,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00880,SER_207553,Chile,12,0,118756,18914,12499,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00881,MOV_407451,Iberoamérica,24,0,160643,57907,74166,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00882,MOV_821499,Cono Sur,24,1,47081,35710,77638,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00883,SER_137373,Iberoamérica,12,0,76869,139915,199922,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00884,SER_241452,Iberoamérica,24,1,55109,31268,26428,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00885,SER_273970,Chile,24,1,36177,41342,91205,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00886,MOV_347866,Chile,24,1,217049,58122,49933,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00887,SER_85219,Iberoamérica,18,0,57012,41585,53007,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00888,MOV_145135,Latinoamérica,36,0,57284,37958,56642,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00889,SER_195459,Iberoamérica,12,0,75068,686052,1023862,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00890,MOV_332356,Cono Sur,18,0,133480,10367,9535,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00891,SER_253983,Global selectivo,12,1,342054,76735,130819,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00892,SER_195748,Chile,24,0,82809,19647,33437,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00893,SER_155806,Chile,12,0,67209,30261,50295,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00894,SER_42992,Iberoamérica,24,1,78830,243714,539377,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00895,MOV_535809,Iberoamérica,24,1,74541,108987,152578,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00896,MOV_72914,Latinoamérica,12,0,322571,19728,14802,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00897,SER_64036,Latinoamérica,24,0,68785,26704,45407,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00898,SER_67627,Cono Sur,18,0,172800,10759,10737,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00899,SER_93589,Cono Sur,18,0,18586,5583,9472,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00900,SER_284204,Cono Sur,36,1,105969,35357,28320,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00901,SER_60328,Global selectivo,12,1,83737,5664,3299,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00902,SER_37652,Chile,18,0,243357,80308,115347,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00903,SER_119322,Chile,12,0,136188,30262,31186,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00904,MOV_340485,Chile,24,1,162939,50157,102153,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00905,MOV_65759,Iberoamérica,24,0,44837,45866,61851,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00906,SER_251309,Cono Sur,18,1,118310,12300,26805,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00907,SER_66575,Cono Sur,24,0,114252,27723,20082,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00908,SER_116266,Cono Sur,24,0,42247,102137,69150,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00909,MOV_461714,Cono Sur,24,0,18481,20984,15047,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00910,SER_90861,Cono Sur,12,1,22760,26056,44153,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00911,MOV_961484,Latinoamérica,24,0,487195,20705,25536,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00912,MOV_572164,Chile,24,0,107881,50642,79279,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00913,MOV_318868,Latinoamérica,24,1,151061,41096,31466,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00914,SER_231260,Chile,36,0,200975,17807,39266,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00915,MOV_299715,Global selectivo,36,0,14303,39992,82965,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00916,MOV_1310538,Iberoamérica,24,0,86588,40131,29171,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00917,MOV_683022,Chile,18,0,307748,43174,80730,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00918,SER_102316,Iberoamérica,18,0,68432,247483,170336,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00919,MOV_49087,Global selectivo,36,0,105479,80333,49343,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00920,SER_61593,Latinoamérica,12,0,39038,34495,48792,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00921,SER_251909,Iberoamérica,18,0,125276,41741,79131,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00922,SER_84916,Chile,24,0,25488,25826,55508,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00923,SER_196307,Global selectivo,12,0,131558,7610,6986,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00924,MOV_887580,Iberoamérica,12,1,141301,7373,5982,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00925,SER_238883,Latinoamérica,36,1,51892,9836,19490,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00926,MOV_363483,Latinoamérica,12,0,161583,20793,33215,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00927,MOV_285840,Cono Sur,24,0,86736,116796,129997,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00928,MOV_714277,Chile,24,1,63444,84804,190336,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00929,SER_233956,Cono Sur,12,0,907902,31312,41400,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00930,MOV_879097,Global selectivo,24,0,108495,29485,13195,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00931,SER_32374,Cono Sur,12,1,52311,53724,35465,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00932,SER_36547,Cono Sur,24,0,104155,80844,161108,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00933,MOV_299534,Chile,36,0,125707,98980,117938,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00934,MOV_864116,Cono Sur,12,0,66575,20143,28975,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00935,MOV_581420,Global selectivo,18,0,133739,75635,72536,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00936,SER_103791,Latinoamérica,36,1,15499,10806,19593,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00937,SER_209648,Global selectivo,36,0,156235,47519,32948,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00938,SER_212315,Latinoamérica,36,1,54747,11210,20044,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00939,SER_61461,Chile,24,0,39404,161343,164833,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00940,SER_200914,Iberoamérica,24,0,290910,31072,21273,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00941,SER_64852,Chile,36,0,70579,43478,74051,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00942,MOV_250124,Iberoamérica,24,0,50790,11147,10639,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00943,SER_90950,Latinoamérica,36,0,124201,17589,19869,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00944,SER_50734,Global selectivo,24,0,56242,50527,98867,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00945,MOV_760919,Iberoamérica,18,0,54518,15058,20505,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00946,SER_229584,Latinoamérica,24,0,140504,86534,87274,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00947,MOV_937101,Iberoamérica,24,1,176161,28915,25252,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00948,SER_35341,Iberoamérica,36,0,97211,44284,23380,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00949,SER_92408,Latinoamérica,24,0,68658,43514,15664,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00950,MOV_283984,Chile,18,0,252111,37620,62512,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00951,MOV_265169,Global selectivo,12,0,390894,52087,82343,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00952,MOV_654299,Global selectivo,12,1,16206,143595,83865,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00953,MOV_1018308,Chile,36,1,295279,10406,22688,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00954,MOV_1426883,Cono Sur,12,0,422622,36249,63721,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00955,SER_63080,Cono Sur,36,0,31504,19561,11606,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00956,SER_93748,Iberoamérica,18,0,42757,45503,33753,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00957,MOV_403068,Cono Sur,24,1,422542,107306,140545,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00958,SER_52355,Latinoamérica,18,1,24009,2414,1348,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00959,SER_67557,Iberoamérica,18,0,316649,211996,427498,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00960,MOV_399174,Cono Sur,36,0,1714664,30329,27418,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00961,MOV_339547,Chile,12,1,263132,50261,105556,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00962,SER_138987,Cono Sur,12,0,68315,84517,99297,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00963,SER_120820,Global selectivo,24,0,140717,14218,23832,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00964,MOV_550134,Chile,12,0,123401,191576,301218,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00965,MOV_134673,Iberoamérica,18,0,204664,10365,8214,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00966,MOV_319096,Cono Sur,24,0,48302,28790,50981,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00967,MOV_400387,Chile,18,1,48094,181313,318577,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00968,MOV_115084,Latinoamérica,24,0,96601,27601,37406,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00969,MOV_1146972,Cono Sur,18,0,505627,74594,122249,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00970,MOV_1015963,Global selectivo,24,0,52828,8438,16803,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00971,MOV_667538,Cono Sur,18,1,421174,45299,51247,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00972,MOV_53457,Chile,24,0,400937,27346,29275,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00973,SER_71811,Global selectivo,12,0,66656,15032,12187,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00974,MOV_254672,Iberoamérica,18,1,92722,51486,72408,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00975,SER_282505,Global selectivo,18,0,306076,14617,29922,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00976,SER_241299,Cono Sur,24,0,81517,92697,67709,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00977,SER_45020,Cono Sur,12,0,54845,14475,29075,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00978,MOV_60405,Cono Sur,24,0,123661,22138,40826,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00979,MOV_936059,Cono Sur,24,0,360169,251505,207004,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00980,MOV_60803,Global selectivo,24,0,100501,141219,146767,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00981,MOV_118301,Global selectivo,18,0,49627,94066,94422,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00982,SER_117465,Latinoamérica,18,1,48971,14958,16623,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00983,MOV_47763,Chile,12,0,369613,89305,68207,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00984,MOV_392794,Iberoamérica,24,0,129769,70936,77039,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00985,SER_67904,Global selectivo,18,0,37960,21288,30732,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00986,SER_62514,Global selectivo,18,0,241823,30713,32492,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00987,MOV_229407,Latinoamérica,36,0,470293,75946,98731,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00988,SER_204201,Latinoamérica,18,0,57316,39742,69185,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00989,SER_88744,Iberoamérica,24,0,56484,444014,676519,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00990,SER_206087,Latinoamérica,18,0,171248,13876,16829,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00991,SER_221512,Chile,36,0,131734,135291,140054,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00992,MOV_512056,Global selectivo,12,1,21414,131760,179419,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00993,MOV_252444,Cono Sur,18,0,217654,20912,16466,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00994,MOV_953300,Latinoamérica,12,0,23046,29401,41361,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00995,MOV_52060,Cono Sur,18,1,416933,31384,58135,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00996,SER_66551,Global selectivo,36,0,27588,73853,161833,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00997,SER_154276,Chile,36,0,39078,95661,138051,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00998,SER_60698,Iberoamérica,24,1,175009,59059,39816,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_00999,MOV_81010,Latinoamérica,18,0,146753,20943,20823,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01000,MOV_597650,Global selectivo,24,1,108664,38148,74452,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01001,MOV_416494,Cono Sur,24,0,83061,121986,162097,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01002,MOV_390497,Latinoamérica,24,1,259733,87898,35543,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01003,MOV_401513,Latinoamérica,36,0,80663,41217,57110,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01004,SER_216498,Chile,18,0,341887,16014,16615,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01005,SER_282463,Global selectivo,12,0,85975,27384,20167,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01006,SER_71462,Cono Sur,36,0,38387,49329,86848,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01007,SER_70923,Latinoamérica,36,1,55396,66260,36320,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01008,MOV_1211419,Iberoamérica,24,0,207832,19856,20614,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01009,MOV_354759,Global selectivo,24,0,230400,93351,200925,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01010,MOV_319076,Cono Sur,12,0,44654,26316,20828,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01011,MOV_93856,Iberoamérica,36,0,25139,15766,20403,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01012,MOV_1333273,Cono Sur,24,1,74308,8264,17952,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01013,SER_82582,Iberoamérica,12,1,468678,10714,4540,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01014,MOV_1064486,Chile,36,0,86787,78749,62355,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01015,SER_89620,Cono Sur,12,0,236832,35963,13179,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01016,SER_95841,Latinoamérica,24,0,326595,42325,42294,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01017,SER_244621,Chile,24,1,180925,24180,20784,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01018,MOV_408567,Cono Sur,12,0,39140,41090,43574,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01019,SER_285041,Iberoamérica,18,0,304328,18839,10765,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01020,SER_41528,Latinoamérica,36,0,243109,113123,108527,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01021,SER_68760,Global selectivo,36,1,57312,52696,31387,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01022,MOV_854006,Latinoamérica,24,0,33584,23052,49919,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01023,MOV_559581,Global selectivo,12,0,126426,24546,10642,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01024,SER_212323,Iberoamérica,24,1,28022,32694,68909,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01025,SER_89671,Iberoamérica,36,0,57949,27058,37234,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01026,SER_124764,Iberoamérica,24,0,285218,44672,28996,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01027,MOV_1235431,Latinoamérica,24,0,54743,78984,34208,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01028,SER_218643,Iberoamérica,18,0,46264,6790,11363,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01029,SER_99144,Iberoamérica,24,0,111260,7378,12500,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01030,MOV_515333,Global selectivo,12,0,83627,28407,52660,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01031,MOV_727293,Chile,18,0,182425,54843,19236,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01032,MOV_691216,Iberoamérica,18,0,16030,24418,49792,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01033,SER_75663,Iberoamérica,12,0,69949,351433,763150,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01034,SER_114100,Chile,24,0,124699,92598,182688,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01035,MOV_711978,Iberoamérica,12,0,50095,20065,33917,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01036,SER_33795,Cono Sur,24,0,284197,24435,26553,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01037,SER_72262,Latinoamérica,24,0,130809,67523,129086,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01038,SER_228686,Chile,36,0,95696,157267,328113,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01039,SER_91425,Latinoamérica,18,0,138663,26715,57705,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01040,MOV_545611,Iberoamérica,24,0,85015,76381,127597,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01041,MOV_417758,Chile,24,1,173368,174111,336330,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01042,MOV_574060,Cono Sur,12,0,143627,83358,74517,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01043,MOV_119698,Iberoamérica,12,0,77881,72599,153778,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01044,SER_90239,Global selectivo,24,1,292945,100330,54531,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01045,MOV_646315,Latinoamérica,24,0,25398,5705,7159,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01046,MOV_362682,Chile,24,0,57550,123246,220589,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01047,SER_90709,Iberoamérica,18,0,17340,55438,62641,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01048,SER_82065,Latinoamérica,24,0,94931,323616,387152,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01049,SER_61143,Iberoamérica,24,0,89991,26898,42741,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01050,MOV_763109,Global selectivo,24,0,149581,39756,82495,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01051,SER_78387,Latinoamérica,24,0,33030,22003,47956,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01052,MOV_1439831,Chile,12,0,146548,43047,91554,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01053,MOV_845659,Global selectivo,24,1,73003,92395,52084,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01054,MOV_130593,Chile,36,0,181185,22933,48127,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01055,MOV_268002,Iberoamérica,24,0,238982,40313,21855,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01056,MOV_374853,Latinoamérica,24,0,1932668,145310,256691,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01057,MOV_533938,Cono Sur,18,1,55246,44010,74618,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01058,MOV_1410900,Cono Sur,12,1,75910,19331,20856,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01059,SER_203331,Cono Sur,36,0,462769,31497,70564,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01060,MOV_587272,Iberoamérica,12,0,49136,29036,53754,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01061,SER_207048,Cono Sur,18,0,223226,16038,14031,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01062,SER_105179,Global selectivo,24,1,543204,26028,43514,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01063,MOV_845887,Cono Sur,24,1,51926,37183,83478,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01064,MOV_718014,Cono Sur,36,0,18443,22469,49179,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01065,MOV_715658,Global selectivo,36,0,194896,25359,49591,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01066,SER_72707,Latinoamérica,24,0,130914,72621,113021,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01067,MOV_266294,Latinoamérica,12,1,23582,65949,142501,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01068,MOV_1422792,Latinoamérica,12,0,99757,70090,56784,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01069,SER_71207,Global selectivo,24,1,152819,34344,49199,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01070,MOV_1071806,Global selectivo,24,0,125609,16038,14797,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01071,SER_158865,Latinoamérica,24,0,380420,49230,89383,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01072,SER_201842,Chile,12,0,115412,23666,18354,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01073,MOV_98568,Iberoamérica,24,1,198969,19346,12535,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01074,SER_117347,Latinoamérica,18,0,53927,29122,22114,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01075,SER_271499,Chile,24,0,105919,25298,56392,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01076,SER_80730,Iberoamérica,24,0,128396,59593,121696,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01077,SER_43871,Latinoamérica,24,0,50227,25508,45594,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01078,MOV_467938,Global selectivo,24,0,65456,69863,30814,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01079,MOV_1301012,Cono Sur,18,0,23684,20775,7651,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01080,MOV_1214314,Iberoamérica,36,0,116650,41335,90456,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01081,SER_35258,Chile,24,0,38465,15254,28480,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01082,SER_97927,Global selectivo,24,1,30385,10122,15942,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01083,MOV_42950,Latinoamérica,12,1,167856,156291,183358,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01084,MOV_766431,Latinoamérica,36,0,108150,20067,15331,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01085,MOV_1433396,Iberoamérica,24,0,38696,23322,23953,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01086,SER_82444,Chile,24,0,100184,13195,7539,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01087,SER_74550,Chile,18,0,145336,31388,27719,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01088,MOV_490033,Global selectivo,12,1,494541,15784,30646,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01089,MOV_79374,Global selectivo,12,1,93054,23550,17948,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01090,SER_46142,Iberoamérica,36,0,108105,53504,41860,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01091,SER_63839,Chile,36,0,35692,21206,12241,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01092,SER_48866,Chile,12,0,1162910,255887,207784,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01093,MOV_503919,Chile,24,0,184732,87229,158987,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01094,MOV_41556,Chile,24,0,216954,28177,33627,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01095,SER_62601,Latinoamérica,36,1,35339,30241,15507,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01096,MOV_54662,Cono Sur,18,0,154955,100991,54945,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01097,SER_34018,Chile,24,0,186925,16112,30221,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01098,SER_252904,Iberoamérica,24,0,59415,20608,8371,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01099,SER_46657,Cono Sur,36,1,135575,17701,15757,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01100,MOV_134126,Latinoamérica,18,0,45163,36739,39858,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01101,SER_116671,Global selectivo,12,0,354493,35631,34005,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01102,SER_84773,Cono Sur,18,0,181388,63786,106036,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01103,MOV_160642,Chile,18,0,85462,75694,64070,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01104,SER_42556,Cono Sur,24,0,84892,16281,20735,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01105,MOV_335791,Latinoamérica,24,1,215128,40149,54176,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01106,MOV_266034,Global selectivo,24,0,99526,20156,32653,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01107,SER_95213,Cono Sur,24,1,17512,28230,53585,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01108,MOV_600583,Global selectivo,12,0,132140,86600,106742,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01109,SER_67329,Cono Sur,24,0,431985,14250,23740,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01110,SER_202010,Iberoamérica,12,1,82520,30638,56750,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01111,SER_280901,Latinoamérica,24,0,53896,20814,25361,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01112,SER_89184,Iberoamérica,12,0,41328,13605,29800,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01113,MOV_1431030,Cono Sur,24,1,17227,57117,41122,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01114,MOV_130987,Latinoamérica,36,1,229838,38936,69612,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01115,SER_93465,Iberoamérica,24,0,13880,29193,18032,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01116,MOV_1412569,Cono Sur,12,0,104967,24553,33107,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01117,MOV_674610,Global selectivo,24,0,15276,34052,60903,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01118,MOV_574370,Chile,36,0,303788,18116,10135,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01119,SER_238291,Iberoamérica,24,0,52535,25429,31214,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01120,SER_283526,Chile,36,1,350334,70294,96876,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01121,SER_65292,Global selectivo,24,0,73535,31184,36002,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01122,MOV_466081,Global selectivo,36,1,231223,26423,54353,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01123,MOV_233063,Global selectivo,36,0,182589,142309,140364,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01124,SER_78173,Global selectivo,24,0,339466,41167,88668,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01125,MOV_245842,Iberoamérica,24,0,92010,66623,127661,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01126,SER_90234,Latinoamérica,24,0,282407,19520,7803,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01127,MOV_401200,Global selectivo,12,1,28046,51909,76615,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01128,MOV_246320,Latinoamérica,18,0,54096,55654,106124,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01129,SER_124662,Cono Sur,18,0,92918,37951,77918,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01130,SER_67391,Chile,18,1,1098495,12302,13653,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01131,MOV_1181863,Chile,24,0,205735,17894,6678,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01132,SER_88047,Global selectivo,36,1,25996,17301,7039,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01133,SER_65698,Iberoamérica,24,1,81535,14418,23332,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01134,MOV_291157,Iberoamérica,24,0,71671,42531,55837,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01135,MOV_612706,Global selectivo,24,0,102814,36150,79543,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01136,SER_125712,Chile,18,0,92161,30388,66181,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01137,SER_133837,Cono Sur,12,1,11961,168610,204241,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01138,SER_73385,Latinoamérica,36,0,255102,51198,95368,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01139,MOV_440918,Chile,36,0,29948,3747,6547,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01140,MOV_94196,Latinoamérica,18,0,190687,156023,332166,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01141,SER_44779,Global selectivo,12,0,252462,38439,25455,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01142,MOV_126250,Latinoamérica,24,0,44412,50350,99645,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01143,MOV_332340,Iberoamérica,12,1,367080,19953,21812,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01144,SER_250923,Global selectivo,24,1,184522,18632,14952,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01145,SER_252635,Cono Sur,24,0,95446,33700,37840,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01146,MOV_1438291,Latinoamérica,36,0,99247,35576,15598,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01147,MOV_1041613,Global selectivo,18,0,96362,123687,68660,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01148,SER_124595,Chile,24,0,170285,20469,39874,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01149,MOV_1169025,Latinoamérica,18,0,154803,24761,49628,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01150,MOV_505292,Iberoamérica,18,0,553657,14712,14094,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01151,MOV_1137888,Cono Sur,36,1,62629,5283,6907,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01152,SER_86152,Latinoamérica,24,1,61850,8302,8434,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01153,MOV_534530,Chile,24,0,54338,37435,58958,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01154,SER_81682,Cono Sur,24,0,80196,51488,83352,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01155,SER_210380,Latinoamérica,18,0,76767,18026,29961,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01156,SER_80625,Latinoamérica,24,0,76738,27994,27200,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01157,MOV_371451,Cono Sur,24,0,15968,11836,25481,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01158,SER_57556,Iberoamérica,24,0,11103,10109,11284,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01159,SER_70617,Latinoamérica,12,0,117461,93376,81159,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01160,MOV_105680,Latinoamérica,18,0,273618,5933,3911,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01161,SER_115212,Cono Sur,18,0,468127,33673,54745,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01162,MOV_180948,Global selectivo,24,0,475482,15239,5777,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01163,MOV_435366,Latinoamérica,18,1,777460,191119,146793,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01164,SER_74432,Chile,24,0,80156,9630,14895,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01165,MOV_291805,Cono Sur,24,0,24039,29363,52706,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01166,SER_78089,Chile,12,1,183661,24960,18476,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01167,SER_52440,Latinoamérica,24,0,36508,93770,78554,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01168,SER_218432,Iberoamérica,24,0,75770,92485,175512,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01169,MOV_191850,Latinoamérica,24,1,115587,20530,38654,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01170,MOV_1239251,Global selectivo,36,1,33168,34923,50635,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01171,SER_86499,Chile,18,1,108177,45594,52660,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01172,SER_84654,Iberoamérica,18,0,146965,5854,4869,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01173,MOV_1411695,Cono Sur,24,0,26719,25296,15220,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01174,SER_37636,Latinoamérica,24,1,96376,29959,15122,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01175,SER_115911,Iberoamérica,18,0,14911,46008,84474,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01176,SER_83940,Iberoamérica,18,1,237503,91600,200002,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01177,SER_35090,Cono Sur,36,0,74872,34235,58339,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01178,MOV_121734,Global selectivo,18,0,350508,36760,41487,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01179,MOV_139900,Latinoamérica,12,0,386827,100165,109894,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01180,MOV_550205,Iberoamérica,24,0,232025,208663,280492,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01181,MOV_894753,Iberoamérica,24,0,33166,20723,20391,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01182,SER_210580,Iberoamérica,18,0,45652,78754,107349,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01183,SER_64969,Chile,18,0,92530,111421,137650,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01184,MOV_353614,Iberoamérica,24,1,197821,70131,71952,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01185,MOV_1189798,Chile,36,0,43518,16449,21732,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01186,MOV_1190469,Chile,12,0,408958,65287,82327,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01187,MOV_1440093,Latinoamérica,24,0,100028,13130,11114,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01188,MOV_416477,Global selectivo,36,0,37236,61064,120083,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01189,SER_46504,Latinoamérica,18,0,222409,220200,179227,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01190,SER_71342,Cono Sur,24,0,14304,31302,14202,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01191,SER_61414,Cono Sur,24,0,34462,15312,14997,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01192,MOV_1184773,Global selectivo,24,0,76570,17776,32886,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01193,MOV_1319504,Latinoamérica,36,0,175243,30807,44007,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01194,SER_65016,Global selectivo,24,0,152012,83443,42502,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01195,MOV_1139817,Global selectivo,36,0,27173,34039,53371,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01196,SER_84469,Chile,24,0,38028,43886,24935,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01197,SER_91746,Global selectivo,36,0,85528,13744,12520,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01198,SER_102025,Cono Sur,24,0,50491,11165,18639,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01199,SER_213130,Latinoamérica,24,0,8734,26841,36745,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01200,MOV_483184,Global selectivo,24,0,409503,62411,130792,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01201,MOV_479455,Iberoamérica,24,0,88907,67682,28984,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01202,MOV_1431043,Cono Sur,12,1,64490,24222,19788,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01203,SER_48553,Chile,18,0,94658,62362,129201,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01204,MOV_602288,Global selectivo,36,0,99710,45621,27764,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01205,MOV_122734,Iberoamérica,24,0,264446,30013,31066,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01206,SER_74108,Chile,24,0,181670,71566,95948,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01207,MOV_870404,Latinoamérica,18,0,63909,29188,10855,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01208,SER_94181,Global selectivo,24,0,16746,198663,76105,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01209,SER_96583,Iberoamérica,18,0,284744,191714,417758,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01210,MOV_206821,Iberoamérica,24,0,32039,26356,34476,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01211,SER_154606,Iberoamérica,24,1,29673,77157,50668,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01212,SER_38850,Cono Sur,36,0,101409,6259,8277,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01213,MOV_225719,Cono Sur,24,0,873261,20534,33895,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01214,SER_34636,Cono Sur,24,0,93591,29528,59443,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01215,SER_110467,Global selectivo,24,0,126601,40868,38622,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01216,MOV_728123,Chile,18,0,532691,78278,54683,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01217,MOV_1038515,Global selectivo,18,1,219506,47747,60231,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01218,MOV_475557,Latinoamérica,24,0,134972,138153,159186,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01219,SER_64747,Latinoamérica,24,0,43877,10628,8727,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01220,MOV_82390,Cono Sur,24,0,34528,25176,46220,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01221,SER_113720,Chile,24,1,26338,10239,22598,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01222,MOV_68450,Latinoamérica,24,0,64796,23943,9833,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01223,MOV_258893,Chile,24,0,162353,32617,57522,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01224,SER_61025,Latinoamérica,36,0,167872,86247,53481,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01225,SER_155537,Cono Sur,24,0,219666,40114,53521,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01226,MOV_73937,Iberoamérica,24,0,400000,377626,737038,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01227,MOV_75258,Latinoamérica,12,0,51867,52246,70239,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01228,MOV_335787,Cono Sur,18,0,263462,19349,19250,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01229,MOV_400329,Iberoamérica,12,0,52234,8387,8310,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01230,SER_93406,Latinoamérica,36,1,192252,101924,181009,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01231,SER_213049,Latinoamérica,36,0,252050,91122,128940,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01232,MOV_311539,Iberoamérica,18,0,150386,37956,28575,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01233,MOV_100416,Global selectivo,24,1,537840,67023,34151,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01234,MOV_316322,Global selectivo,18,0,90151,56247,69901,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01235,SER_72499,Chile,36,0,92993,160911,92235,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01236,SER_96402,Latinoamérica,18,0,1433653,10791,6327,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01237,SER_226826,Cono Sur,18,0,99335,10980,24215,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01238,MOV_346648,Global selectivo,24,1,463616,88208,49831,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01239,MOV_759001,Iberoamérica,12,0,39534,59233,32591,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01240,SER_75455,Latinoamérica,18,1,6531,68575,139295,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01241,SER_43967,Global selectivo,24,0,176895,10792,19569,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01242,MOV_438145,Cono Sur,36,0,405033,55658,106950,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01243,SER_45997,Chile,36,1,46873,41557,48483,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01244,SER_51488,Iberoamérica,24,0,31362,104796,167752,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01245,SER_222266,Cono Sur,24,0,57947,11428,16277,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01246,SER_71308,Cono Sur,18,0,211232,24504,46948,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01247,MOV_791570,Chile,36,0,26166,130460,169807,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01248,SER_209630,Global selectivo,18,1,60032,8810,14205,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01249,MOV_592695,Chile,18,0,47462,39901,88522,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01250,MOV_55890,Cono Sur,12,1,65872,50218,102129,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01251,MOV_948635,Iberoamérica,36,0,29789,171837,273958,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01252,SER_93821,Iberoamérica,24,0,175470,122859,233471,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01253,MOV_82887,Global selectivo,12,1,158713,183714,298824,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01254,SER_120763,Chile,12,0,36069,168708,190355,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01255,SER_146406,Iberoamérica,12,0,61242,42541,67103,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01256,MOV_228933,Global selectivo,24,0,19050,226360,477767,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01257,MOV_522887,Chile,24,0,225626,41674,63263,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01258,SER_65974,Global selectivo,36,0,371091,17203,18164,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01259,SER_61836,Global selectivo,12,1,91216,142713,152122,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01260,MOV_204435,Iberoamérica,24,0,47891,23092,39834,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01261,MOV_299340,Cono Sur,18,1,104890,51963,22217,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01262,MOV_1084514,Latinoamérica,18,0,33464,9566,4027,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01263,SER_43192,Global selectivo,36,0,77270,103428,79071,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01264,SER_244431,Cono Sur,24,0,102749,66767,53935,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01265,MOV_1422289,Chile,36,1,18341,62934,25528,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01266,MOV_851925,Chile,12,0,57004,54189,43752,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01267,MOV_547539,Cono Sur,12,1,38411,68806,51602,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01268,SER_61528,Iberoamérica,18,1,37405,50813,99258,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01269,SER_225092,Chile,24,0,63016,18881,29896,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01270,MOV_270343,Cono Sur,24,0,102678,144149,151999,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01271,MOV_268725,Global selectivo,12,0,132413,36546,40186,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01272,MOV_1085046,Cono Sur,18,0,96313,68883,123355,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01273,MOV_461992,Cono Sur,36,0,62748,285122,608821,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01274,MOV_457712,Iberoamérica,12,1,413400,270976,144787,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01275,MOV_221667,Iberoamérica,24,0,16345,12383,22366,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01276,SER_31934,Iberoamérica,12,0,142427,12632,15451,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01277,MOV_451618,Chile,18,0,151000,9327,3675,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01278,SER_257509,Latinoamérica,18,0,21453,30247,58872,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01279,SER_74182,Global selectivo,24,0,147189,50114,100252,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01280,SER_67082,Cono Sur,18,0,103596,35595,46652,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01281,MOV_829503,Chile,24,0,136889,56290,123706,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01282,SER_55295,Iberoamérica,36,0,162204,10274,19121,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01283,SER_284226,Cono Sur,18,1,276640,145510,60492,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01284,SER_125935,Cono Sur,18,1,308535,106402,55265,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01285,SER_72462,Global selectivo,24,0,156800,9128,8117,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01286,MOV_1115009,Iberoamérica,18,1,170198,97842,156933,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01287,MOV_421456,Iberoamérica,12,0,178415,32212,17013,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01288,MOV_1431002,Global selectivo,36,1,106209,22460,35325,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01289,SER_157221,Latinoamérica,36,0,89668,91428,69722,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01290,MOV_424139,Latinoamérica,12,0,1348078,152255,296647,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01291,MOV_305638,Latinoamérica,24,0,16248,47461,103991,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01292,SER_250994,Global selectivo,24,0,366505,49280,34040,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01293,SER_67485,Global selectivo,18,0,38307,70292,110516,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01294,SER_242101,Cono Sur,12,0,48802,22672,44829,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01295,MOV_287084,Chile,12,0,185591,21604,46088,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01296,MOV_420915,Chile,18,0,222178,27712,62217,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01297,MOV_158150,Global selectivo,36,0,121157,30566,29325,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01298,SER_86762,Latinoamérica,24,0,716122,117348,148804,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01299,SER_244793,Iberoamérica,24,0,56439,40923,56683,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01300,MOV_320846,Chile,24,0,169763,59711,65019,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01301,SER_94499,Iberoamérica,18,0,59224,10916,8548,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01302,SER_77444,Cono Sur,24,0,64009,6291,9376,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01303,SER_224924,Chile,18,0,140179,44542,96648,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01304,SER_62306,Latinoamérica,36,1,31208,22013,17830,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01305,MOV_288171,Latinoamérica,24,1,71847,439230,285407,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01306,MOV_1279433,Iberoamérica,24,1,13112,12723,12090,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01307,SER_89606,Latinoamérica,12,0,101492,8363,18345,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01308,MOV_268920,Chile,24,0,262418,67928,117572,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01309,MOV_708981,Iberoamérica,18,0,126593,27390,21168,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01310,MOV_527261,Latinoamérica,36,0,131246,67681,70770,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01311,MOV_483455,Chile,18,0,630164,44789,97619,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01312,MOV_355111,Global selectivo,24,1,100731,21919,38997,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01313,SER_65352,Cono Sur,24,0,50041,105639,193531,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01314,SER_122648,Latinoamérica,18,0,146095,16888,22141,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01315,SER_196013,Cono Sur,24,0,126026,24547,14751,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01316,SER_32683,Global selectivo,24,0,150151,28182,38324,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01317,SER_223311,Latinoamérica,24,0,133515,34266,35081,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01318,SER_118335,Global selectivo,24,0,60319,56886,72426,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01319,SER_248467,Chile,12,0,21570,45575,47313,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01320,MOV_847143,Cono Sur,36,0,187486,30976,53968,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01321,MOV_110410,Latinoamérica,24,1,46455,31361,64381,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01322,SER_76719,Global selectivo,24,1,66751,47562,42740,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01323,SER_46331,Chile,24,0,428368,39989,66155,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01324,MOV_354072,Iberoamérica,36,0,81800,49129,59963,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01325,MOV_564898,Global selectivo,24,0,82867,8502,4923,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01326,SER_229516,Cono Sur,12,0,495602,180698,109336,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01327,MOV_726429,Latinoamérica,24,0,63226,28118,60036,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01328,MOV_296100,Global selectivo,18,1,379004,65151,63777,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01329,SER_92804,Global selectivo,18,0,37872,53623,67667,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01330,SER_67549,Latinoamérica,18,0,246372,138432,143947,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01331,MOV_1282138,Cono Sur,24,0,153371,70079,151925,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01332,SER_234859,Iberoamérica,24,0,393281,30350,54916,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01333,MOV_411626,Chile,24,0,187201,61133,35261,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01334,SER_252879,Global selectivo,18,0,81271,34110,60534,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01335,SER_85628,Iberoamérica,18,1,199790,59158,107323,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01336,SER_60901,Iberoamérica,24,0,64105,44442,18802,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01337,SER_246621,Chile,12,0,24584,28526,53684,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01338,SER_271644,Cono Sur,18,0,77395,26417,45820,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01339,SER_96827,Latinoamérica,24,1,53120,50357,95935,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01340,SER_113622,Chile,24,1,433339,193063,380187,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01341,MOV_77953,Cono Sur,12,0,99097,83938,34874,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01342,SER_136294,Latinoamérica,24,1,54842,15859,13191,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01343,SER_65894,Chile,24,1,24568,48225,29429,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01344,SER_81127,Latinoamérica,24,0,681690,44270,59125,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01345,SER_209544,Iberoamérica,18,1,118515,23471,40700,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01346,MOV_241554,Latinoamérica,12,0,115870,23666,37697,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01347,SER_72682,Global selectivo,24,0,65112,39717,67977,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01348,SER_198170,Iberoamérica,12,0,12560,16395,23608,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01349,MOV_314065,Iberoamérica,36,0,129284,6403,2816,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01350,MOV_58224,Iberoamérica,24,0,114229,31133,15927,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01351,MOV_773975,Chile,18,0,93577,85313,55809,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01352,SER_74286,Latinoamérica,24,0,162360,11153,4099,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01353,MOV_567568,Global selectivo,12,0,138141,32296,57737,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01354,SER_232342,Latinoamérica,12,0,97390,69565,58580,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01355,SER_214523,Global selectivo,36,0,15963,228608,437043,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01356,MOV_264419,Iberoamérica,36,0,385604,9326,17841,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01357,MOV_1290409,Iberoamérica,24,0,486034,13239,18868,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01358,MOV_1210794,Global selectivo,18,0,75522,68591,140802,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01359,SER_56296,Cono Sur,24,0,86557,7176,10015,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01360,MOV_661595,Global selectivo,24,0,94296,108895,191419,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01361,MOV_1389147,Iberoamérica,24,0,362839,38282,67700,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01362,MOV_955991,Latinoamérica,18,0,81917,123539,150825,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01363,SER_62865,Global selectivo,36,0,126404,42812,84930,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01364,SER_213960,Iberoamérica,18,0,22884,44718,35145,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01365,MOV_624091,Cono Sur,24,0,76280,236911,99623,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01366,MOV_818809,Iberoamérica,12,0,62250,31181,43792,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01367,MOV_659993,Latinoamérica,24,1,216112,21536,28204,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01368,SER_284675,Cono Sur,24,0,103429,48134,22150,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01369,MOV_664332,Global selectivo,12,0,220374,55268,91877,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01370,SER_88419,Global selectivo,18,1,263747,10189,14888,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01371,MOV_454286,Global selectivo,36,1,695659,48459,56417,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01372,SER_238522,Cono Sur,24,1,54243,25875,37083,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01373,SER_77410,Chile,36,0,270977,85759,53567,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01374,SER_154822,Chile,24,0,163740,132002,66769,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01375,MOV_1006161,Cono Sur,24,0,17253,32754,25010,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01376,SER_96130,Iberoamérica,12,0,53330,245179,469166,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01377,MOV_500860,Chile,24,0,1001899,28355,55804,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01378,SER_103863,Cono Sur,18,0,126937,149113,329789,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01379,MOV_1116488,Cono Sur,24,0,331836,9304,5814,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01380,MOV_560204,Latinoamérica,24,0,102786,30516,47618,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01381,MOV_1053745,Cono Sur,24,0,18009,80675,90815,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01382,MOV_393003,Iberoamérica,24,1,50448,41313,33689,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01383,SER_242875,Chile,36,0,486442,53945,52556,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01384,SER_54332,Global selectivo,12,0,566913,18113,25038,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01385,MOV_809787,Iberoamérica,18,0,145391,28213,18484,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01386,MOV_1167351,Cono Sur,24,0,219338,209767,468734,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01387,SER_196322,Cono Sur,12,1,301605,110571,160498,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01388,MOV_137566,Chile,24,0,141801,30057,32218,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01389,SER_69740,Global selectivo,24,0,288682,24428,34396,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01390,MOV_364540,Chile,18,1,109601,73577,47344,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01391,SER_206916,Global selectivo,24,1,73306,42987,71967,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01392,MOV_156643,Global selectivo,18,1,238949,42118,41682,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01393,SER_89384,Chile,36,0,160919,14798,27059,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01394,SER_66053,Cono Sur,24,0,59861,15030,22862,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01395,MOV_1024774,Chile,18,0,65826,45587,47616,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01396,MOV_635891,Cono Sur,36,1,237253,138631,156074,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01397,MOV_655431,Iberoamérica,24,1,110166,97595,187311,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01398,MOV_98344,Global selectivo,24,0,55657,13876,29724,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01399,MOV_445583,Global selectivo,36,0,62148,73915,68943,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01400,MOV_157449,Chile,36,0,66482,16113,9178,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01401,MOV_753601,Iberoamérica,36,0,275072,25555,25624,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01402,SER_96713,Iberoamérica,24,0,76087,62355,56286,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01403,MOV_1059638,Chile,24,0,187042,21570,12954,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01404,MOV_138372,Global selectivo,12,0,247432,64912,46535,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01405,SER_74829,Latinoamérica,24,0,84623,37346,74185,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01406,MOV_76812,Chile,36,0,112580,24720,37507,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01407,SER_61550,Cono Sur,18,1,98365,107580,178639,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01408,SER_66902,Chile,24,1,264574,33808,58631,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01409,MOV_37951,Chile,18,0,317153,19294,23359,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01410,SER_41954,Global selectivo,24,0,74348,153353,68808,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01411,MOV_74860,Iberoamérica,36,0,40032,34375,20116,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01412,MOV_400728,Cono Sur,12,0,314288,27145,58022,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01413,MOV_1066383,Latinoamérica,24,1,30599,11127,4975,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01414,SER_59298,Latinoamérica,18,0,11049,23939,29705,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01415,MOV_566451,Global selectivo,36,0,137932,214078,163303,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01416,MOV_1032194,Iberoamérica,24,1,112903,56871,120512,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01417,SER_245240,Cono Sur,24,0,417985,48899,40726,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01418,SER_1427,Global selectivo,18,0,174982,15771,10343,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01419,SER_204028,Chile,18,1,114686,45102,95338,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01420,MOV_51995,Cono Sur,18,0,50914,37479,21634,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01421,MOV_66129,Latinoamérica,24,0,661573,194684,104311,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01422,SER_38320,Iberoamérica,24,0,111823,28929,25480,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01423,MOV_34182,Chile,18,0,138221,13790,14131,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01424,SER_63436,Chile,24,0,39259,214759,228687,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01425,MOV_333620,Global selectivo,12,0,63554,49421,110290,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01426,MOV_1005681,Global selectivo,24,0,36038,22568,14112,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01427,SER_66579,Iberoamérica,18,0,324627,15680,24330,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01428,MOV_829038,Iberoamérica,36,0,10459,17957,25968,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01429,SER_204349,Global selectivo,12,0,80362,37100,61906,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01430,MOV_831028,Cono Sur,18,0,86576,15737,19298,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01431,MOV_86569,Latinoamérica,36,0,317562,253124,129382,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01432,MOV_434773,Chile,36,0,352381,95158,67320,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01433,MOV_480881,Cono Sur,12,0,45602,7867,9870,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01434,SER_219318,Global selectivo,12,0,216157,21971,19407,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01435,MOV_185008,Iberoamérica,18,0,50367,109740,125205,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01436,SER_67607,Chile,24,0,396232,37904,36555,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01437,MOV_1201898,Global selectivo,24,1,167355,37445,41471,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01438,MOV_1182297,Global selectivo,18,0,342086,95633,168835,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01439,SER_272486,Iberoamérica,24,0,125565,15228,12028,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01440,SER_126398,Cono Sur,18,0,28812,6495,12681,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01441,MOV_359156,Latinoamérica,24,0,68580,33453,27607,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01442,SER_225659,Cono Sur,12,0,60269,4889,3926,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01443,MOV_860317,Latinoamérica,12,1,973020,32917,57908,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01444,MOV_457837,Chile,24,0,25261,91441,63872,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01445,MOV_415086,Chile,24,0,129765,93961,51556,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01446,MOV_459992,Chile,36,0,103794,7509,7118,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01447,MOV_567973,Latinoamérica,12,0,587098,46939,91070,Alto,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01448,SER_88027,Latinoamérica,24,0,159999,59568,102833,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01449,SER_132522,Iberoamérica,12,0,58103,48392,62298,Bajo,OFERTA_FICTICIA; no disponibilidad ni derechos verificados
+OFER_01450,MOV_1030613,Chile,24,0,187881,109250,107898,Medio,OFERTA_FICTICIA; no disponibilidad ni derechos verificados

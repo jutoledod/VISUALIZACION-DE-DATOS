@@ -1,0 +1,7 @@
+﻿plan,mercado,tarifa_mensual_usd_SIM,suscriptores_activos_SIM,reproducciones_mes_por_usuario_SIM,naturaleza
+Base,Chile,7.5,130000,0.9,"ESCENARIO SINTETICO, no datos StreamView ni Netflix"
+Premium,Chile,11.0,40000,1.4,"ESCENARIO SINTETICO, no datos StreamView ni Netflix"
+Base,México,6.8,240000,1.1,"ESCENARIO SINTETICO, no datos StreamView ni Netflix"
+Premium,México,10.9,52000,1.6,"ESCENARIO SINTETICO, no datos StreamView ni Netflix"
+Base,Brasil,6.5,260000,1.0,"ESCENARIO SINTETICO, no datos StreamView ni Netflix"
+Premium,Brasil,10.4,62000,1.7,"ESCENARIO SINTETICO, no datos StreamView ni Netflix"
