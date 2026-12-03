@@ -1,6 +1,6 @@
 # Mapa de desarrollo · EFT de Visualización de Datos
 
-**Estado al 1 de diciembre de 2026.** El proyecto corresponde al **caso 4, Adquisiciones y Licenciamiento (G04)**. Ya están construidos y validados el módulo compartido (`src/`), las tablas procesadas (`data/processed/`), el cuaderno enriquecido (`notebooks/G04_licenciamiento_catalogo.ipynb`), las figuras ejecutivas (`images/`) y el dashboard interactivo en dos versiones (`dashboard/app.py` en Streamlit + `dashboard/G04_Dashboard.html` autocontenido). Los próximos entregables son el informe PDF, la presentación ejecutiva y la preparación de la defensa individual.
+**Estado al 2 de diciembre de 2026.** El proyecto corresponde al **caso 4, Adquisiciones y Licenciamiento (G04)**. Ya están preparados el análisis reproducible, el dashboard, el informe integrador, la presentación ejecutiva y el guion de defensa. El informe y la presentación están en `entrega/` y el guion está en `defensa/`.
 
 ## Qué estamos resolviendo
 
@@ -10,7 +10,7 @@ El cuaderno usa un **tono exploratorio con voz de bitácora**. Cada bloque plant
 
 ## Qué está hecho
 
-El [cuaderno G04](./G04_licenciamiento_catalogo.ipynb) está ejecutado y conserva sus tablas y gráficos. Ábrelo con Jupyter desde la raíz si necesitas reproducirlos. Usa Python con `pandas`, `numpy`, `scipy` y `matplotlib`.
+El [cuaderno G04 actualizado](./notebooks/G04_licenciamiento_catalogo.ipynb) usa el módulo compartido `src/g04_licenciamiento.py` y contiene los cálculos que se presentan en el dashboard. Para reproducirlos, inicia Jupyter desde la raíz con las dependencias de `requirements.txt`. La [primera versión del cuaderno](./notebooks/historico/G04_licenciamiento_catalogo.ipynb) documenta el análisis inicial y conserva sus resultados.
 
 1. **Cargamos y unimos los datos.** Se validaron 1.450 ofertas únicas con coincidencia en el catálogo por `contenido_id`. La unión mantiene una fila por oferta. Las tablas puente de género y país pueden tener varias filas por título. Úsalas a su nivel de detalle si se incorporan a un filtro o visualización.
 2. **Definimos el saldo simulado.** Es el ingreso atribuible proyectado de cada licencia menos su costo total. Como supuesto provisional, el modelo toma ambos importes como comparables. La fuente no especifica el período del ingreso. Confirmar ese período es importante antes de interpretar la cifra como resultado económico de un contrato.
@@ -26,12 +26,16 @@ El [cuaderno G04](./G04_licenciamiento_catalogo.ipynb) está ejecutado y conserv
 
 Con demanda base o +30%, la principal maximiza el saldo. Si la demanda cae 30%, la alternativa deja **US$114.757,50 más de saldo** que mantener la principal y cuesta **US$773.223 menos**. Comparten 17 ofertas. La principal deja US$6.082.497 disponibles del presupuesto. Estos montos son simulados.
 
-Para consultar el detalle, ve a la **sección 5** del cuaderno para costo, exclusividad y territorio, **sección 6** para sensibilidad, **sección 7** para las dos listas completas y las tres ofertas que se reemplazan, y **sección 8** para reproducir el gasto directamente desde el CSV. [Cuaderno G04](./G04_licenciamiento_catalogo.ipynb)
+Para consultar el detalle, ve a la **sección 5** del cuaderno actualizado para sensibilidad, **sección 6** para las listas y los tres reemplazos, **sección 7** para composición comercial y políticas, y **sección 8** para reproducir el gasto desde el CSV original. [Cuaderno G04 actualizado](./notebooks/G04_licenciamiento_catalogo.ipynb)
 
 ## Dónde consultar cada cosa
 
 | Necesidad | Fuente |
 | --- | --- |
+| Revisar metodología, resultados, recomendación y limitaciones | [Informe integrador](./entrega/Informe_Integrador_G04.pdf) |
+| Presentar la decisión y los tres escenarios de demanda | [Presentación ejecutiva](<./entrega/Audiovisual 2.0 - Presentación Ejecutiva Examen.pptx>) |
+| Ensayar las ocho diapositivas en dos rondas de cuatro integrantes y preparar las preguntas individuales | [Guion de defensa en Markdown](./defensa/Guion_Defensa_EFT_G04_4_Participantes.md) |
+| Explorar carteras, escenarios y ofertas en el navegador | [Dashboard interactivo](./dashboard/G04_Dashboard.html) |
 | Revisar fechas, etapas, requisitos y entregables de la evaluación | [Pauta.md](./Pauta.md) |
 | Ver la decisión exacta del caso, su audiencia y qué se pide en defensa | [BRIEF_G04.pdf](./G04_LICENCIAMIENTO_CATALOGO/BRIEF_G04.pdf) |
 | Consultar alcance de la entrega y reglas para interpretar los datos simulados | [GUIA_EFT_ESTUDIANTES.pdf](./BASE_COMUN/GUIA_EFT_ESTUDIANTES.pdf) |
@@ -43,10 +47,9 @@ Para consultar el detalle, ve a la **sección 5** del cuaderno para costo, exclu
 
 **Decisión sobre los planes.** Se usan como contexto de mercado. Las ofertas tienen territorios contractuales y los planes tienen países. Chile es la única etiqueta que coincide literalmente. Incorporar ingresos de planes al cálculo por licencia requeriría una equivalencia territorial y un método de atribución.
 
-## Cómo continuar
+## Entrega y defensa
 
-1. **Dashboard y módulo compartido (completado).** Se consolidó `src/g04_licenciamiento.py` como fuente única de verdad, `notebooks/G04_licenciamiento_catalogo.ipynb` (con auditoría de fan-out, punto de quiebre en −17,8% y escenarios de política comercial), las 6 figuras PNG en `images/`, el tablero `dashboard/app.py` (Streamlit + simulador MILP en vivo) y `dashboard/G04_Dashboard.html` (versión offline).
-2. **Redactar el informe integrador en PDF** y **preparar la presentación ejecutiva**. Usar la misma evidencia de `src/g04_licenciamiento.py`, las figuras de `images/` y las capturas del dashboard. La guía orienta un informe de **6 a 10 páginas** y una presentación de **hasta 8 diapositivas**. Explicar el problema, cómo se tomó la decisión, las dos opciones, los trade-offs comerciales y las limitaciones del cálculo.
-3. **Cerrar entrega y practicar la defensa individual.** Ejecutar `python src/validar_consistencia.py` para comprobar que las cifras coincidan en todos los productos. Para la defensa, practicar cómo obtener el gasto desde el CSV, explicar la unión por `contenido_id` (y el efecto del fan-out evitado) y mostrar por qué una caída de demanda superior a 17,8% cambia la recomendación. [Guía de la EFT](./BASE_COMUN/GUIA_EFT_ESTUDIANTES.pdf)
+1. **Entregar la versión final.** Usar el PDF y el PowerPoint de `entrega/`, junto con el dashboard y los archivos que permiten reproducir el análisis. El dashboard tiene una versión HTML autocontenida y otra en Streamlit con un simulador que recalcula las carteras.
+2. **Practicar la defensa individual.** Usar el guion de `defensa/` y ensayar cómo obtener el gasto desde el CSV, explicar la unión por `contenido_id` y justificar el cambio de cartera en el escenario −30%. Una caída de aproximadamente 17,8% iguala el saldo de las **dos carteras fijas** comparadas en el dashboard. [Guía de la EFT](./BASE_COMUN/GUIA_EFT_ESTUDIANTES.pdf)
 
-El informe PDF y la presentación ejecutiva están **pendientes** en `reports/`. Si necesitas ajustar un supuesto, edita `src/g04_licenciamiento.py` y vuelve a ejecutar el flujo completo para actualizar cifras, figuras y dashboard.
+Si se modifica un supuesto, parte de `src/g04_licenciamiento.py` y regenera las tablas, las figuras y el dashboard. Ejecuta `python src/validar_consistencia.py` antes de trasladar los resultados nuevos al informe, la presentación y el guion.

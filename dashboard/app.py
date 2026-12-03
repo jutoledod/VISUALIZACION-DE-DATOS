@@ -615,3 +615,5 @@ with tab4:
             f"- Quedan **{g04.fusd(ver_p['disponible_usd'], 0)}** bajo el tope de US$ 8 millones.\n"
             f"- Coincidencia exacta con el módulo `src/g04_licenciamiento.py`."
         )
+
+st.caption("Equipo: " + " · ".join(g04.INTEGRANTES))

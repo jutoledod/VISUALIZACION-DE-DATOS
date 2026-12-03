@@ -26,7 +26,7 @@ ESCENARIOS_DEMANDA = {
     "Demanda base": 1.0,
     "Demanda +30%": 1.3,
 }
-INTEGRANTES = ["Álvaro Uribe", "Nicolás Hölck", "Juan Toledo"]
+INTEGRANTES = ["Álvaro Uribe", "Nicolás Hölck", "Juan Toledo", "Benjamin Martinez"]
 
 # Paleta accesible (alto contraste WCAG AA, distinguible para daltonismo)
 PALETTE = {
